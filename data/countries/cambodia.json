@@ -212,9 +212,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
-      "fatca_iga_date": "2016-12-22",
+      "fatca_iga_date": "2016-12-23",
       "fatca_iga_notes": "US-Cambodia Model 1 FATCA IGA signed 2015 / in force Dec 2016; ABA Bank and ACLEDA collect Form W-9 from US customers.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "6- or 12-month Extension of Stay (EB/ER) + apartment lease + FPCS confirmation",
       "residency_card_required": "Yes (Resident Only)",
@@ -265,7 +265,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille member; standard ER/EB extensions rarely require legalized US civil documents, though marriage/corporate filings require consular legalization.",
       "fbi_background_check_required": "No",
       "fbi_check_validity_days": 0,

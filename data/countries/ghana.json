@@ -233,7 +233,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA signed, but Accra Tier-1 banks (Stanbic Bank Ghana, Ecobank, Standard Chartered Ghana, Absa) comply directly via Form W-9 and require the Non-Citizen Ghana Card.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + GIS Residence Permit + Non-Citizen Ghana Card + GRA TIN + lease + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille Convention member; US civil and FBI documents requiring official use in Ghana follow US State Department authentication and Ghanaian Embassy legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

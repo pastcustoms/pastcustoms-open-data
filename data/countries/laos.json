@@ -208,7 +208,7 @@
       "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Laos has no FATCA IGA; BCEL and JDB report US account holders directly as FFIs and require Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "6- or 12-month Stay Permit + Work Permit Card + employer letter",
       "residency_card_required": "Yes (Resident Only)",
@@ -259,7 +259,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille member; US degrees or corporate records required for NI-B2/LA-B2 permits need US authentication and Lao Embassy legalization if requested.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

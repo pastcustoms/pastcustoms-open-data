@@ -235,9 +235,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
-      "fatca_iga_date": "2017-03-01",
+      "fatca_iga_date": "2017-06-07",
       "fatca_iga_notes": "US-Antigua and Barbuda Model 1 FATCA IGA in force; local banks enforce Form W-9, two bank/professional references, and source-of-funds KYC.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -288,7 +288,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1981-11-01",
       "hague_status_note": "Hague Apostille Convention member since 1981; US apostilled FBI checks and vital records are accepted directly.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

@@ -118,7 +118,7 @@
       "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
       "fatca_iga_date": "2014-07-01",
       "fatca_iga_notes": "US-Cayman Islands Model 1 FATCA IGA in force since 2014; Cayman banks enforce rigorous AML/KYC and IRS Form W-9 compliance.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Work Permit / GCCP / Residency Certificate + employer/income proof + notarized bank reference + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -199,7 +199,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1965-04-25",
       "hague_status_note": "Hague Apostille Convention applies via UK extension (1965); US apostilled civil records and FBI checks are accepted by WORC.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

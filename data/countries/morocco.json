@@ -233,7 +233,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA in force, but Moroccan banks (Attijariwafa, Bank of Africa, CIH) enforce Form W-9 under direct FATCA compliance and Office des Changes currency rules.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + legalized lease + Carte de Sejour (or Recepisse) + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2016-08-14",
       "hague_status_note": "Hague Apostille Convention member since 2016; US apostilled FBI checks and vital records are accepted by Moroccan prefectures after sworn French/Arabic translation.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 90,

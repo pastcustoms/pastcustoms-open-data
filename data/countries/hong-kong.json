@@ -278,7 +278,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1965-04-25",
       "hague_status_note": "Hague Apostille Convention jurisdiction (HKSAR High Court); English US documents generally accepted without translation.",
       "fbi_background_check_required": "No",
       "fbi_check_validity_days": null,

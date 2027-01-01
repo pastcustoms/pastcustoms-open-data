@@ -233,7 +233,7 @@
       "fatca_iga_status": "No IGA",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Fiji banks (ANZ Fiji, Westpac Fiji, BSP) operate as FATCA-compliant FFIs and routinely open FJD/USD accounts for US citizens with Immigration Approval-in-Principle (for FJD 100k deposits), FRCS TIN, and Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + Fiji Immigration AIP/permit + FRCS TIN + proof of address + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1970-10-10",
       "hague_status_note": "Hague Apostille Convention member since 1971; US civil and FBI documents require standard US apostilles and are accepted directly in English.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

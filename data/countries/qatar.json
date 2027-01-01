@@ -208,7 +208,7 @@
       "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
       "fatca_iga_date": "2015-06-23",
       "fatca_iga_notes": "US-Qatar Model 1 FATCA IGA in force since June 2015; Qatari banks require Form W-9 from US citizens.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Qatar ID (QID) + employer salary certificate (or property title deed) + local address",
       "residency_card_required": "Yes (Resident Only)",
@@ -259,7 +259,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille member; US university degrees, marriage, and birth certificates require US State + US Dept of State authentication + Embassy of Qatar legalization in Washington, DC.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

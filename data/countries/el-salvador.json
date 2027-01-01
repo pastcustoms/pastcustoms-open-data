@@ -237,7 +237,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA signed, but major Salvadoran banks (Banco Agricola, BAC Credomatic, Banco Cuscatlan) register directly as FATCA FFIs and require Form W-9 and a local residency card.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Carnet de Residencia + NIT tax ID + US passport + local utility bill + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -288,7 +288,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1996-05-31",
       "hague_status_note": "Hague Apostille Convention member since 1996; US federal (FBI) and state (birth/marriage) apostilles are required for DGME residency.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 90,

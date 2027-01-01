@@ -278,7 +278,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1965-01-24",
       "hague_status_note": "UK is a Hague Apostille Convention member (English docs; US apostille accepted when requested).",
       "fbi_background_check_required": "Conditional",
       "fbi_check_validity_days": 180,

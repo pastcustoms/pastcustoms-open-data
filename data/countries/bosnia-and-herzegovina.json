@@ -133,7 +133,7 @@
       "fatca_iga_status": "No IGA",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Bosnia and Herzegovina has no bilateral FATCA IGA; major European-owned banks (UniCredit Bank, Raiffeisen Bank BiH, Intesa Sanpaolo Banka) operate as FATCA-compliant FFIs and require a residence permit or d.o.o. registration plus Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + SPS residence permit (or d.o.o. docs) + JIB/ID + bijeli karton + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -214,7 +214,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1992-03-06",
       "hague_status_note": "Hague Apostille Convention member; US civil and FBI records require apostilles plus sworn local translation (sudski tumac).",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

@@ -233,7 +233,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA signed, but Kenyan Tier-1 banks (Stanbic, Standard Chartered Kenya, NCBA, Equity) comply directly with FATCA via Form W-9 and require an Alien Card and KRA PIN.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille Convention member; US vital records and documents requiring official authentication follow US State Department authentication and Kenyan Embassy legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

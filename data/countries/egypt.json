@@ -233,7 +233,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA in force, though major Egyptian banks (CIB, HSBC Egypt, QNB Alahli) enforce Form W-9 and Central Bank of Egypt KYC rules for US account holders.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille Convention member; US documents used for Egyptian residency or property filings require US State Department authentication and Egyptian Consulate legalization.",
       "fbi_background_check_required": "No",
       "fbi_check_validity_days": 180,

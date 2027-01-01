@@ -151,9 +151,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1 - In Force",
-      "fatca_iga_date": "2017-01-23",
+      "fatca_iga_date": "2018-04-06",
       "fatca_iga_notes": "Grenada has a FATCA Model 1 IGA with the US; Republic Bank Grenada, Grenada Co-operative Bank, and CIBC Caribbean onboard US residents with passport, address proof, two references, and Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + permit/CBI cert + utility proof + 2 bank/professional references + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -280,7 +280,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2002-04-07",
       "hague_status_note": "Hague Apostille Convention member; US state and federal (FBI) documents require standard apostilles in English.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

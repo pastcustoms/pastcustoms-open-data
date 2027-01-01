@@ -233,7 +233,7 @@
       "fatca_iga_status": "Direct FFI Reporting (Non-IGA)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "No formal FATCA IGA signed, but Kigali Tier-1 banks (Bank of Kigali, I&M Bank Rwanda, Equity Bank Rwanda) onboard US expats smoothly with DGIE residence card and Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + DGIE Foreigner ID/permit + Kigali lease + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2024-06-05",
       "hague_status_note": "Hague Apostille Convention member (entered into force June 2024); US documents with standard Hague apostilles are accepted for IremboGov DGIE permit filings.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

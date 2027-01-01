@@ -206,9 +206,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
-      "fatca_iga_date": "2016-11-15",
-      "fatca_iga_notes": "US-Saudi Arabia Model 1 FATCA IGA in force since Nov 2016; Saudi banks require Form W-9 and Nafath digital ID.",
-      "eu_basic_payment_account_right": true,
+      "fatca_iga_date": "2017-02-28",
+      "fatca_iga_notes": "US-Saudi Arabia Model 1 FATCA IGA in force since Feb 28, 2017; Saudi banks require Form W-9 and Nafath digital ID.",
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Iqama or Premium Residency ID + SPL National Address + Absher/Nafath + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -259,7 +259,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2022-12-07",
       "hague_status_note": "Hague Apostille Convention member since Dec 2022; US apostilles are accepted for degrees and civil records (plus QVP/Musadaqah degree check for regulated roles).",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

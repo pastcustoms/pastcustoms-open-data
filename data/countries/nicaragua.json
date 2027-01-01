@@ -229,11 +229,11 @@
       ]
     },
     "banking_fatca": {
-      "fatca_iga_model": "No IGA",
-      "fatca_iga_status": "No IGA",
-      "fatca_iga_date": null,
-      "fatca_iga_notes": "Nicaragua has no bilateral FATCA IGA; major private banks (BAC Credomatic, Lafise Bancentro, Banpro) report directly as FATCA-compliant FFIs and require a cedula de residencia and Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "fatca_iga_model": "Model 2",
+      "fatca_iga_status": "Model 2 - Agreement in Substance",
+      "fatca_iga_date": "2014-06-30",
+      "fatca_iga_notes": "Nicaragua has a US Model 2 FATCA agreement in substance, treated as in effect since June 30, 2014; major private banks (BAC Credomatic, Lafise Bancentro, Banpro) report directly as FATCA-compliant FFIs and require a cedula de residencia and Form W-9.",
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + cedula de residencia + utility proof + income verification + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2013-05-14",
       "hague_status_note": "Hague Apostille Convention member since 2013; US federal (FBI) and state civil documents require standard apostilles plus Spanish notary translation in Nicaragua.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

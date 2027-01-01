@@ -279,8 +279,8 @@
       ]
     },
     "paperwork_apostille": {
-      "hague_apostille_member": "Yes",
-      "hague_apostille_party": "Yes",
+      "hague_apostille_member": "No",
+      "hague_apostille_party": "No",
       "hague_apostille_date": "2027-02-28",
       "hague_status_note": "Thailand acceded June 30, 2026; the Apostille Convention enters into force Feb 28, 2027. Prior to Feb 28, 2027, US documents require Thai Embassy/Consulate legalization.",
       "fbi_background_check_required": "Conditional",

@@ -233,7 +233,7 @@
       "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Andorra has no FATCA IGA with the US; Andorran banks report directly to the IRS under FFI agreements with strict US-person compliance.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "NIA (Andorran Immigration Number) + Source-of-Funds Dossier",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1996-12-31",
       "hague_status_note": "Hague Apostille Convention member; US federal apostille on FBI check (issued within 3 months) required.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 90,

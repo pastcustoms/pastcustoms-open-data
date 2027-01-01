@@ -213,7 +213,7 @@
       "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Jordan has no FATCA IGA; Arab Bank, Bank al Etihad, and Housing Bank report US clients directly as FFIs and require Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "MOI Annual Residency Card + lease agreement + proof of income + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -264,7 +264,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille member; US marriage, birth, and degree certificates for MOI residency require US State + US Dept of State authentication + Embassy of Jordan legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

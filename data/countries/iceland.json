@@ -233,7 +233,7 @@
       "fatca_iga_status": "Model 1 - In Force",
       "fatca_iga_date": "2015-09-22",
       "fatca_iga_notes": "US-Iceland Reciprocal Model 1 IGA in force Sept 22, 2015.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Kennitala (10-digit Icelandic national ID number) required for retail banking",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2004-11-27",
       "hague_status_note": "Hague Apostille Convention member; US apostille accepted on vital records and criminal checks.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

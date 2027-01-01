@@ -208,7 +208,7 @@
       "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Nepal has no FATCA IGA; Standard Chartered Nepal and Nabil Bank report US citizens under direct FFI rules and collect Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Long-term Non-Tourist, Business, Study, or Marriage Visa + local address + PAN (if working)",
       "residency_card_required": "Yes (Resident Only)",
@@ -259,7 +259,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "No",
       "hague_apostille_party": "No",
-      "hague_apostille_date": false,
+      "hague_apostille_date": null,
       "hague_status_note": "Not a Hague Apostille member; US civil/academic documents for FDI Business, Marriage, or Non-Tourist visas require US Dept of State authentication and Embassy of Nepal legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

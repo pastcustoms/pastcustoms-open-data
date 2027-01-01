@@ -228,7 +228,7 @@
       "fatca_iga_status": "Model 1B IGA (Non-Reciprocal)",
       "fatca_iga_date": "2015-09-17",
       "fatca_iga_notes": "US-Bahamas Model 1 FATCA IGA in force since Sept 2015; Bahamian banks strictly enforce Form W-9 and Exchange Control rules.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "BEATS / Annual / Permanent Residency Permit + utility bill + bank reference + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -279,7 +279,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1973-07-10",
       "hague_status_note": "Hague Apostille Convention member since 1973; US apostilled FBI background checks and vital records are accepted by Bahamas Immigration.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

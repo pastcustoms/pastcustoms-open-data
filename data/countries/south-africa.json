@@ -233,7 +233,7 @@
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
       "fatca_iga_date": "2014-10-28",
       "fatca_iga_notes": "US-South Africa Model 1 FATCA IGA in force since Oct 2014; South African banks enforce strict FICA KYC, Form W-9, and SARB Balance of Payments (BOP) exchange-control coding.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1995-04-30",
       "hague_status_note": "Hague Apostille Convention member since 1995; US apostilled civil records and FBI clearances are accepted by DHA and SA consulates.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

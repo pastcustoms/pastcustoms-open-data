@@ -239,7 +239,7 @@
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
       "fatca_iga_date": "2015-08-31",
       "fatca_iga_notes": "US-India Model 1 FATCA IGA in force since Aug 2015; Indian banks require Form W-9, US TIN, and PAN.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "FRRO Registration Certificate (or OCI card) + Indian PAN + local address proof",
       "residency_card_required": "Yes (Resident Only)",
@@ -290,7 +290,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2005-07-14",
       "hague_status_note": "Hague Apostille Convention member since 2005; US apostilled marriage/birth/degree records accepted for OCI and Employment Visas.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

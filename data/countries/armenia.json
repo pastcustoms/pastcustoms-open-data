@@ -144,7 +144,7 @@
       "retirement_visa_gap_usd": null,
       "single_ssa_qualifies_retirement_visa": "No Visa Track",
       "ssa_payments_abroad_allowed": true,
-      "ssa_idd_available": true,
+      "ssa_idd_available": false,
       "local_tax_category": "Taxable Locally (1973 CIS Treaty / FTC)",
       "local_tax_exempt": false,
       "local_tax_notes": "Covered by the narrow 1973 US-USSR/CIS tax treaty (no modern exclusive Social Security clause); US Social Security remains reportable to the IRS with Foreign Tax Credit coordination.",
@@ -278,7 +278,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1994-08-14",
       "hague_status_note": "Hague Apostille Convention member; US apostille + notarized Armenian translation required on civil records.",
       "fbi_background_check_required": "No",
       "fbi_check_validity_days": null,

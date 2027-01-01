@@ -233,7 +233,7 @@
       "fatca_iga_status": "No FATCA IGA (Direct FFI Reporting)",
       "fatca_iga_date": null,
       "fatca_iga_notes": "Albania has no FATCA IGA with the US; Albanian banks report directly to the IRS under FFI agreements and require Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Albanian Residence Card + Personal ID / Tax ID (NIPT for businesses)",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2004-05-09",
       "hague_status_note": "Hague Apostille Convention member; US federal apostille on FBI check + notarized Albanian translation required.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

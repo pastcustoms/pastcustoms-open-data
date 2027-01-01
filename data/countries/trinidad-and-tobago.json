@@ -116,9 +116,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1A IGA (Reciprocal)",
-      "fatca_iga_date": "2016-08-19",
+      "fatca_iga_date": "2017-09-22",
       "fatca_iga_notes": "US-Trinidad and Tobago Model 1 FATCA IGA signed Aug 2016; local banks require a Work Permit, BIR number, and Form W-9, and enforce strict retail USD forex allocation caps.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "Work Permit / PR + BIR tax number + utility bill + employer letter + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -199,7 +199,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2000-07-14",
       "hague_status_note": "Hague Apostille Convention member since July 2000; US apostilled FBI checks and degrees are accepted by the Ministry of National Security.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

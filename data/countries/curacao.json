@@ -233,7 +233,7 @@
       "fatca_iga_status": "Model 1 - In Force",
       "fatca_iga_date": "2016-08-03",
       "fatca_iga_notes": "Curacao has a FATCA Model 1 IGA in force; MCB (Maduro & Curiel's Bank), Banco di Caribe, and Orco Bank onboard US citizens holding a Sedula, CRIB tax number, and Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + Sedula (Kranshi) + CRIB tax number + 6 months US bank statements + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2010-10-10",
       "hague_status_note": "Covered under the Kingdom of the Netherlands Hague Apostille extension; US civil and FBI records require standard US apostilles.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

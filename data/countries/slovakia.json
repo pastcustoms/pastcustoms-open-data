@@ -216,7 +216,7 @@
       "fatca_iga_status": "Model 1 - In Force",
       "fatca_iga_date": "2015-11-09",
       "fatca_iga_notes": "US-Slovak Republic Reciprocal Model 1 IGA in force Nov 9, 2015.",
-      "eu_basic_payment_account_right": false,
+      "eu_basic_payment_account_right": true,
       "local_tax_id_required": "No",
       "local_tax_id_name": "Slovak Temporary Residence Card (or Foreign Police filing receipt) + Rodne cislo",
       "residency_card_required": "Resident Strongly Preferred",
@@ -261,7 +261,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2002-02-18",
       "hague_status_note": "Hague Apostille Convention member; US federal apostille + Slovak court translation required within 90 days.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 90,

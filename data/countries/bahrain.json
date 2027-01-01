@@ -231,9 +231,9 @@
     "banking_fatca": {
       "fatca_iga_model": "Model 1",
       "fatca_iga_status": "Model 1 - In Force",
-      "fatca_iga_date": "2017-01-18",
+      "fatca_iga_date": "2018-03-05",
       "fatca_iga_notes": "Bahrain has a FATCA Model 1 IGA in force with the US; Tier-1 banks (NBB, BBK, Standard Chartered Bahrain) onboard US residents cleanly once the CPR smart ID card is issued.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + Bahrain CPR ID card + employment/CR letter or Golden Residency + lease + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "2013-12-31",
       "hague_status_note": "Hague Apostille Convention member since 2013; US birth, marriage, and degree documents require standard US apostilles without embassy legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

@@ -133,7 +133,7 @@
       "fatca_iga_status": "No IGA",
       "fatca_iga_date": null,
       "fatca_iga_notes": "North Macedonia has no bilateral FATCA IGA; Tier-1 banks (Komercijalna Banka, NLB Banka Skopje, Stopanska Banka) report as FATCA-compliant FFIs and open MKD/EUR accounts for residents and DOOEL owners with Form W-9.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + MVR residence card or DOOEL registration + notarized lease + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -260,7 +260,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1991-11-17",
       "hague_status_note": "Hague Apostille Convention member; US civil and FBI records require apostilles plus sworn Macedonian translation.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,

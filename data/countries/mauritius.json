@@ -233,7 +233,7 @@
       "fatca_iga_status": "Model 1 Reciprocal (In Force)",
       "fatca_iga_date": "2014-08-29",
       "fatca_iga_notes": "Mauritius signed a FATCA Model 1 IGA with the US; Tier-1 local banks (MCB, Absa Mauritius, SBM) onboard US citizens smoothly with Form W-9 and EDB permit proof.",
-      "eu_basic_payment_account_right": true,
+      "eu_basic_payment_account_right": false,
       "local_tax_id_required": "Yes",
       "local_tax_id_name": "US passport + EDB Approval-in-Principle/permit + proof of address + bank reference + Form W-9",
       "residency_card_required": "Yes (Resident Only)",
@@ -284,7 +284,7 @@
     "paperwork_apostille": {
       "hague_apostille_member": "Yes",
       "hague_apostille_party": "Yes",
-      "hague_apostille_date": true,
+      "hague_apostille_date": "1968-03-12",
       "hague_status_note": "Hague Apostille Convention member since 1968; US federal (FBI) and state civil documents require standard apostille without embassy legalization.",
       "fbi_background_check_required": "Yes",
       "fbi_check_validity_days": 180,
