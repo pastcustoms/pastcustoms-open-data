@@ -32,7 +32,7 @@ jobs:
           NOTES: ${{ github.event.inputs.notes }}
         run: |
           if [ -z "$NOTES" ]; then
-            NOTES="Past Customs Open Data and Research $TAG (70 CC BY 4.0 datasets across 113 countries). Research Hub: https://pastcustoms.com/research | Zenodo: https://zenodo.org/records/25616950"
+            NOTES="Past Customs Open Data and Research $TAG (70 CC BY 4.0 datasets across 113 countries). Research Hub: https://pastcustoms.com/research | Zenodo: https://zenodo.org/records/25868600"
           fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
