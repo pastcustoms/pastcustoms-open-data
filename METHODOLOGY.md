@@ -1,4 +1,7 @@
-# Methodology: Past Customs Open Data v2027.4.1
+# Methodology: Past Customs Open Data v2027.4.2
+
+Patch v2027.4.2 (January 1, 2027) corrects source joins and derived fields. Advisory levels use the ISO alpha-3 code in the official State Department advisory link. FATCA dates use the US Treasury IGA table. UTC offsets use the IANA time zone database standard offset. Treaty age uses the entry-into-force year and is null when the treaty is not active. Apostille dates use the HCCH entry-into-force date. OpenFlights route counts use the June 2014 snapshot, with Türkiye and Curaçao mapped by country and airport. Scoring formulas are otherwise unchanged; dependent scores and ranks were recomputed from the corrected inputs. The France visitor and retirement visa floor is EUR 1,501.94 net per month (EUR 18,023.34 net per year), in force since December 1, 2026, about $1,605 at the dataset exchange rate.
+
 
 Patch v2027.4.1 (December 24, 2026) keeps the v2027.4 methods unchanged. It aligns the Dataset 34 Global Peace Index scores and global ranks for 9 countries to the verified IEP Global Peace Index 2026 report, and aligns the Dataset 47 ti_cpi_reference_score column license label to CC BY-ND 4.0. No formula, weight, or scoring rule changed.
 

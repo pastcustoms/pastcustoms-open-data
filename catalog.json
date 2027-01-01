@@ -1,16 +1,16 @@
 {
   "name": "Past Customs Open Data and Research",
-  "version": "v2027.4.1",
-  "publication_date": "2026-12-24",
+  "version": "v2027.4.2",
+  "publication_date": "2027-01-01",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Bullard, Vaughn",
   "publisher": "Past Customs",
   "concept_doi": "10.5281/zenodo.25455775",
-  "version_doi": "10.5281/zenodo.25616950",
-  "zenodo_record_url": "https://zenodo.org/records/25616950",
-  "previous_version": "v2027.4",
-  "previous_version_doi": "10.5281/zenodo.25615955",
+  "version_doi": null,
+  "zenodo_record_url": null,
+  "previous_version": "v2027.4.1",
+  "previous_version_doi": "10.5281/zenodo.25616950",
   "canonical_url": "https://pastcustoms.com/research",
   "country_count": 113,
   "dataset_count": 70,
@@ -81,8 +81,8 @@
       "rows": 113,
       "license": "CC BY 4.0",
       "sha256": {
-        "data/visa-income-thresholds-2027.csv": "22cd1e95c0a6d836726a76d263e84e10418e35aa2ca578b5d1a2ad88613f0ba4",
-        "data/visa-income-thresholds-2027.json": "51ec2c011ed32b80eab865898752ff900f1675defcc20a0f920757d3edf5db03"
+        "data/visa-income-thresholds-2027.csv": "b78bcb0c4c5323d9550f03a79e14f9c6930fe28be8614b3395d4381e82cda9b2",
+        "data/visa-income-thresholds-2027.json": "6f47de202db9482bbcf940ecf3114b3ee1be568cce6f48a48fccd4c378a8022e"
       }
     },
     {
@@ -99,8 +99,8 @@
       "rows": 113,
       "license": "CC BY 4.0",
       "sha256": {
-        "data/social-security-purchasing-power-2027.csv": "50cd6eb1d781281ddfedf95b9371e258bec53281c677f40a548a5acc9cc0bbfa",
-        "data/social-security-purchasing-power-2027.json": "784467f4030c36542d2179cd0bfa37c5b1207e771a395918ed157568e57b292f"
+        "data/social-security-purchasing-power-2027.csv": "bc602bbb2557e8c90d07b6434d023edf8f116bbb4b060bd59893bcd8f39c3f7e",
+        "data/social-security-purchasing-power-2027.json": "4fea31a87a63753e6a41b76976dd6f20239fc7c7f9afb1fae4a4b2d1a0f1d6b4"
       }
     },
     {
@@ -153,8 +153,8 @@
       "rows": 113,
       "license": "CC BY 4.0",
       "sha256": {
-        "data/us-banking-fatca-friction-2027.csv": "c80f2f56e9e742e179009cd48cd97c745c936a6d5c17695321e449766e5f1f67",
-        "data/us-banking-fatca-friction-2027.json": "f28392d67c84b88f50fd386372d40609fba411345d4d90f2fcd5d020167e9736"
+        "data/us-banking-fatca-friction-2027.csv": "0f68436f238bd7f1f081bbb2ddc75278292f3cd6660d41ded48ef4cab64af606",
+        "data/us-banking-fatca-friction-2027.json": "03b5ee5d92d742514388c9a595576ced1e37d0cb1a42a34c4399ab5299188661"
       }
     },
     {
@@ -171,8 +171,8 @@
       "rows": 113,
       "license": "CC BY 4.0",
       "sha256": {
-        "data/relocation-paperwork-apostille-2027.csv": "c18bf97abbf6f1ad7d52ddc7765842f2f7def4ac20952e3e70522564aa28a413",
-        "data/relocation-paperwork-apostille-2027.json": "57a1369c3b6a083973a9698db82e408b808698e0dcfc471d9249dd57e65cb4c6"
+        "data/relocation-paperwork-apostille-2027.csv": "bede753163fa27f632f34d1e8d31965f8c3c37e5d53e4a9af811ca648ba534e2",
+        "data/relocation-paperwork-apostille-2027.json": "b5003906b92fcc81f81868d87cd528044eae49152c2d165f2b85a5380a3d528a"
       }
     },
     {
@@ -293,9 +293,9 @@
         }
       ],
       "sha256": {
-        "data/treaty-totalization-stack-2027.csv": "1d1702799bb87913063b679e3e334cb982b860d80ce68ceb1d4b7cef068bf89a",
-        "data/treaty-totalization-stack-2027.json": "1ed612a3a09136019da52c8971c24a686370e96596bcc2ae50f29ff641d31c56",
-        "research/treaty-totalization-stack-2027.html": "6a39c8fec16a0d90d6293a7b00c7867265f98792e617996046eebb815d075f0d"
+        "data/treaty-totalization-stack-2027.csv": "450963227b3655246d2039f23bf72df03630c19b07541fc96cbb2d33dd32b6d0",
+        "data/treaty-totalization-stack-2027.json": "295cb59712667b67c873e939e4dcf771296fe44d9d763cde8dd652fba8b69080",
+        "research/treaty-totalization-stack-2027.html": "674e329b0a5058d8692cc337f703a54f4c9937bf4d7acb7fa84544752d2e24b4"
       }
     },
     {
@@ -334,9 +334,9 @@
         }
       ],
       "sha256": {
-        "data/retirement-visa-ssa-eligibility-2027.csv": "c215d0308b4c4f12cdc5a39cdfa7564e13ec83a33915fbe6477dda5812ab3c48",
-        "data/retirement-visa-ssa-eligibility-2027.json": "493850a8d643f7891e3937237b5b09ccdf06a45eeff2482567dddcf61ab69688",
-        "research/retirement-visa-ssa-eligibility-2027.html": "30e1f08ab8203a6d4bad14ee1d78946becc541e8d721dd0d7c587a540084a3fe"
+        "data/retirement-visa-ssa-eligibility-2027.csv": "f12153d56cd475f2ebb8e62ffcd26503b9f926beeddf8a0d45a462beb71f997a",
+        "data/retirement-visa-ssa-eligibility-2027.json": "93042b3d120bd95acf22dc9a146b3d8660a3912a9097a1fb994b0400e149d451",
+        "research/retirement-visa-ssa-eligibility-2027.html": "e8cf9274739bccb1d6c79f58952996e323f57d21a723089f1a0c8f6e291ab719"
       }
     },
     {
@@ -416,9 +416,9 @@
         }
       ],
       "sha256": {
-        "data/special-regime-affordability-2027.csv": "5473da71e792e614dea556f769df98e7af2b8e2ba09a3548b9dfc3992aad36b1",
-        "data/special-regime-affordability-2027.json": "2b216d91d312c1f73b97f77e36392dbff9457bdc27a4668e3abe7ba2f3131cf2",
-        "research/special-regime-affordability-2027.html": "36fc5592ba0f084497d9d175b63dbdd44d667a315ba890e9bf89414438ad286c"
+        "data/special-regime-affordability-2027.csv": "186d6f4a0ddd99cb77276bec2a5ab1720ff6bbdae27095d6ac16d2d4f35a2e8b",
+        "data/special-regime-affordability-2027.json": "0d874cc7a911e6a60ff4445fa7db8b960170317e68bcf65667f80d44472b4a89",
+        "research/special-regime-affordability-2027.html": "f54da7e9b1bdf555877981cef778c01926668e5d6cf82f0859590f3d48452144"
       }
     },
     {
@@ -457,9 +457,9 @@
         }
       ],
       "sha256": {
-        "data/lowest-cost-legal-residency-2027.csv": "4aef3d1e05cc34a122c2c2886ae64f0487a10cbd8e7c1951f3386565e8029ad1",
-        "data/lowest-cost-legal-residency-2027.json": "8862feb7314f81d0a018988345f5a5dad58246093b9fc6bb10c3ba1af095ab67",
-        "research/lowest-cost-legal-residency-2027.html": "9962e83379399f377acdc90a80bc08495c9762c404b6957c74bfaa6d8f14ca8a"
+        "data/lowest-cost-legal-residency-2027.csv": "a4feab781b834a41d68eb07050cf05d1d6b6baa728610e3cafdb4024df972e3c",
+        "data/lowest-cost-legal-residency-2027.json": "d469d105bb7d13a9976963ea1a6a2955a601b9327617045b2b1ef7f0c40f3c21",
+        "research/lowest-cost-legal-residency-2027.html": "1ddacf3ef1cf7e4bf010aaf0d4fb8642f7e319fe4e41279aad7885b61d9c1468"
       }
     },
     {
@@ -544,8 +544,8 @@
         }
       ],
       "sha256": {
-        "data/citizenship-clock-vs-cost-2027.csv": "d4e0ea89c153e727e9701757ad2cfea7e148bf7dca9a8f1b6eabcc443d3bd18b",
-        "data/citizenship-clock-vs-cost-2027.json": "e60cf3da9b067a3db920e35f9565c732b7eb4cafef56872ba963b935079bc5cb",
+        "data/citizenship-clock-vs-cost-2027.csv": "90b5a1201f5f18f5ecb1931694a3a77bce742dd08077570376f08f1800bdcda6",
+        "data/citizenship-clock-vs-cost-2027.json": "31cbbc72c8b236cbbc5aa6fafdb1e012843811242be2802e4d12cad9c5cd6116",
         "research/citizenship-clock-vs-cost-2027.html": "3ca0cc75c84b9e4b54443b8b1d1d74c76b85197334f6ce75fb73bca9d478104b"
       }
     },
@@ -585,9 +585,9 @@
         }
       ],
       "sha256": {
-        "data/settlement-friction-index-2027.csv": "1a3a2768825b4fcbd101ef2c447213d867f8089cf8a0af9af7cfe120fac63d6b",
-        "data/settlement-friction-index-2027.json": "e5c60f0420659e59b077b2492c496158147802b816a8305dad21ea60ddae3ab3",
-        "research/settlement-friction-index-2027.html": "ea57ebdef2f0e137f0f84224dcd3dceca313c305b88d2c89f09f0482a6e3fde9"
+        "data/settlement-friction-index-2027.csv": "7238f3a51aa5439044bb639f21c2d0ee09caaf2b70e09fb0cbde5e6fbbbe24f3",
+        "data/settlement-friction-index-2027.json": "7bd528f2b85b35c96f87613ec660ed74a9bbbd444c412a718f3ba34d3e97c5ba",
+        "research/settlement-friction-index-2027.html": "02002bfa9f33a96deb77d6c6bf27efabab4f47a1ee28ce3bcf67997de9f0ade6"
       }
     },
     {
@@ -626,9 +626,9 @@
         }
       ],
       "sha256": {
-        "data/ancestry-dual-citizenship-routes-2027.csv": "be90170a308c9922ecb66afda704830ea60f543d8616e692dd7a186b3e2e7bb4",
-        "data/ancestry-dual-citizenship-routes-2027.json": "fb6751c05d2a8acfd30c3b482e805c566dcedaceb367175db3470310efd9b558",
-        "research/ancestry-dual-citizenship-routes-2027.html": "257d5389066ecea866271d2e6ce768b18d8f06c6ec6d25744131e6e1c2ee3011"
+        "data/ancestry-dual-citizenship-routes-2027.csv": "8e66f35ef6d6b6f4de6ebbec1e82680d878739c99ac7a75da5e40ffc353b3244",
+        "data/ancestry-dual-citizenship-routes-2027.json": "28b06676c1f67aaaa9925afbc2305f106eef5f0603c61943a73fcd813a676096",
+        "research/ancestry-dual-citizenship-routes-2027.html": "5de8b535d1e8f2fff721efd298e2a90ab51d59eb3252bcc33055ced2a487c900"
       }
     },
     {
@@ -667,9 +667,9 @@
         }
       ],
       "sha256": {
-        "data/fatca-banking-access-2027.csv": "6c0967df31cdacacb5c17828c461a27be4f08adafd8b5f72e0fdef9e05d6978f",
-        "data/fatca-banking-access-2027.json": "2e1b604fa933c30ce69367dcbef65db32b45ea0ce6802b733943dce491aed856",
-        "research/fatca-banking-access-2027.html": "3f4df9ec71b3f4133c8b99cdc91862ffc08e3f9c7180f9c319e6b0da9de7e8d7"
+        "data/fatca-banking-access-2027.csv": "4114562fa0c0c99a436ff4580bb672d5cbc052091f834e7b8cef4cbb5443590d",
+        "data/fatca-banking-access-2027.json": "ede32e954e092650c43dffed8ac3ad0168d8e577930f570bd2b70348a7d978b9",
+        "research/fatca-banking-access-2027.html": "ecaa97e8ce211088663a705c64073007c6a0d9563115fa97af81cf144e48e818"
       }
     },
     {
@@ -708,9 +708,9 @@
         }
       ],
       "sha256": {
-        "data/us-investor-brokerage-access-2027.csv": "ab0aa81b9aad5d641b5b17bb43b5f5e0c77d7633805a3b6445328e7ec9ff5403",
-        "data/us-investor-brokerage-access-2027.json": "5fd8543bb90d92a0b58e8a32e4f00e277352f494f46efde61706a972b18d4330",
-        "research/us-investor-brokerage-access-2027.html": "895d125230f72dfb0aeb410321c450072fd432a12cfbb8715fc160628ce53eda"
+        "data/us-investor-brokerage-access-2027.csv": "beb0a1607d95f012c65ca5ab5ee1c72997e07cabf58ca2d2104d98a5a9b574ec",
+        "data/us-investor-brokerage-access-2027.json": "c17a51f732d77a7a3ac2078af2a08820975ac8c59c9d3720bf4e0dfe97384bad",
+        "research/us-investor-brokerage-access-2027.html": "5122f0509c31d5a34637e81c6041abcbb24717815a18f7deba91f91a27d3f556"
       }
     },
     {
@@ -749,8 +749,8 @@
         }
       ],
       "sha256": {
-        "data/banking-residency-onboarding-2027.csv": "d7c952bd9140729f6ec704634034e119a372352010d62e7eec8a7b5c0633d977",
-        "data/banking-residency-onboarding-2027.json": "6008d4531ab9bf3aa5a0031e229884e3461e6c1308504ad0d6664d8f938328fb",
+        "data/banking-residency-onboarding-2027.csv": "4e8b3f9bd9dcb766b4a9808d394f714aa125e31ca160296d44f9616db6379dec",
+        "data/banking-residency-onboarding-2027.json": "4b55fcebe288ab0a31d0d0187be1080f6677cacc77aa82e66a54c2136772e7f4",
         "research/banking-residency-onboarding-2027.html": "6d74672efd0a4abe6bcbdac2e625519832b9c216c47bae441099b20abb11b1d2"
       }
     },
@@ -923,8 +923,8 @@
         }
       ],
       "sha256": {
-        "data/family-relocation-total-cost-2027.csv": "b91575c2dc425b66ee3f30f352f3810d24014f16b75c944e1116db787566a21f",
-        "data/family-relocation-total-cost-2027.json": "eb5cf60d6491a0c551e57402bf382ce792c8a482623f49aa057d37606b0008d8",
+        "data/family-relocation-total-cost-2027.csv": "706522d1eaef2643f23443ff22e9108ba437edaa1519f26a6dcf64c40e9c5e1a",
+        "data/family-relocation-total-cost-2027.json": "20d9515a6927897f244d66779e171e555d6a15f11cb16ff31b5158ce58595219",
         "research/family-relocation-total-cost-2027.html": "8fdfee69cc38cacfb2ff70edf61bb55effcde230ee387c4e2e24bce36596ed8e"
       }
     },
@@ -1005,9 +1005,9 @@
         }
       ],
       "sha256": {
-        "data/family-visa-dependent-cost-2027.csv": "fec08276e5aaea8aef7ea34e83f40546101df5925868b59b4466287804059388",
-        "data/family-visa-dependent-cost-2027.json": "dd9f60586b4b8da4546c44b1d388488991e0bec65230ebe62e0df4303f940971",
-        "research/family-visa-dependent-cost-2027.html": "6cc52d7369cde2207a9b0952474434db03b19c4245e579ed20b357b22dd1ffe6"
+        "data/family-visa-dependent-cost-2027.csv": "b765a379b931addcf7a87664fa1f2664850c33d317a9e577aa45dcb8a768151b",
+        "data/family-visa-dependent-cost-2027.json": "a58f9219ec8e811393a0c17c0321d259b8de8c7336177664635d1a0a90993545",
+        "research/family-visa-dependent-cost-2027.html": "756c01e09776e325a49cf280fcc9d67f2261ad3cf9a8174383c534f18e1bcc22"
       }
     },
     {
@@ -1215,9 +1215,9 @@
         }
       ],
       "sha256": {
-        "data/safety-and-stability-for-us-expats-2027.csv": "68462581e947e2e9457f12395e41268fac32a94e3c743d6b5e7dbc67e27d30c3",
-        "data/safety-and-stability-for-us-expats-2027.json": "91740fe1cc5243aa3e6557efb86b1b887598346be894f2b4135bbf4ebf157446",
-        "research/safety-and-stability-for-us-expats-2027.html": "96a0316e820164a872ea043e9c00d88e7f2d54e2025039cd7f9d01c5a981a012"
+        "data/safety-and-stability-for-us-expats-2027.csv": "2b8303e24bc4b108d29faf2e79dd250fbefb4a678a544c49c770c301c3e8da67",
+        "data/safety-and-stability-for-us-expats-2027.json": "021ebfdb161413c7db44d1e9512e648c88f1fc661ae5b23dd058cffb34df45f8",
+        "research/safety-and-stability-for-us-expats-2027.html": "3deea5de285e2ab11fdb6c8c614483d5b4453378072ef64acc75ceb8e22e4431"
       }
     },
     {
@@ -1551,9 +1551,9 @@
         }
       ],
       "sha256": {
-        "data/country-correlation-matrix-2027.csv": "5cf2a6d8955e70ee1749d957e57f58e8fb8a0e9349af811306004130ae796e7f",
-        "data/country-correlation-matrix-2027.json": "1b034ba65fbdbc34a03b229a4d2413ea3dbacf75113b602b3a15b560479252fd",
-        "research/country-correlation-matrix-2027.html": "3a848ba340c0eed1f7eec9a95ac59dd60a3452a7df47736a93838f3b3522e1bd"
+        "data/country-correlation-matrix-2027.csv": "0143026a94e749f3d95d86b24d1b7d98b516c7ca143678c999122a70e7d613ad",
+        "data/country-correlation-matrix-2027.json": "5130e07ab1dbd98d85baf326af2fd23e57879735e227ed90d423e097ec0ac396",
+        "research/country-correlation-matrix-2027.html": "ecf0074b8f2ef938a65a981c4453706621d589ad083c7b045485a5fbc203f6ee"
       }
     },
     {
@@ -1602,9 +1602,9 @@
         }
       ],
       "sha256": {
-        "data/ssa-beneficiaries-feie-filers-abroad-2027.csv": "2f3799af7d327be41efe4fa3289edb70e00670c16d69c00b3be83619ca3a670c",
-        "data/ssa-beneficiaries-feie-filers-abroad-2027.json": "6b754ed39e001edfcea60cd27073dc85b94e54d21faea139ea3de8a05349bfa0",
-        "research/ssa-beneficiaries-feie-filers-abroad-2027.html": "e954ddf986ea4f7f8b3b9af61e798ccd543729f1989736fe74f60b6b34782e87"
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.csv": "459fac4fc635751ef52b28fdfb07bfdf2697d1ec595964eff8c051fd3388abcd",
+        "data/ssa-beneficiaries-feie-filers-abroad-2027.json": "5c790ad646852440902b583ac9845c05c01c47039c8eff12a53a9781497e1f86",
+        "research/ssa-beneficiaries-feie-filers-abroad-2027.html": "4fbe1aba5543a6a79a53977cadffbaef1dcf4c9054d214a040565a0453321a4c"
       }
     },
     {
@@ -1842,9 +1842,9 @@
         }
       ],
       "sha256": {
-        "data/safety-crime-and-advisory-2027.csv": "501167986c03925be34eec605048f42b549f3d74017d076c59987b00edd50c5f",
-        "data/safety-crime-and-advisory-2027.json": "3be39dac3a8cbdedcafbf4f418b6a0a8e84d673dbafbe8b90b5242564160ad34",
-        "research/safety-crime-and-advisory-2027.html": "d1a2137b8f33efd5f2453caaa276b9a019e60966d284467239d897137ab69ee3"
+        "data/safety-crime-and-advisory-2027.csv": "8ab24a344593c88448609e7869bf817b5fcc312f825f0bc79181abbfa61d2b2c",
+        "data/safety-crime-and-advisory-2027.json": "3856b3abc5854b4e1f7affbb7ceae250f85fe50d138a5bf8d6fd43a12d3c5222",
+        "research/safety-crime-and-advisory-2027.html": "b84c8785a9f55718cd20f17a59d0cac9721bc5894c8449e8e3d45e56a21427a2"
       }
     },
     {
@@ -1939,9 +1939,9 @@
         }
       ],
       "sha256": {
-        "data/air-connectivity-to-the-us-2027.csv": "0d8cb18d72afdc07cce7424edcf9c2a7b265cacce6235048bb479aa5338c3f49",
-        "data/air-connectivity-to-the-us-2027.json": "5044870b06a20a2eda8427bdcb4a7dd1797416effc7672ba0325673914dd32dc",
-        "research/air-connectivity-to-the-us-2027.html": "cf7eff2e40284b4bafe704615d54c827a23d0c37440e062f159cff56de46bfca"
+        "data/air-connectivity-to-the-us-2027.csv": "ffb9fc322b28264d48ed3a90ff9c7c2da395662791a5a64464a4225c9a0a8bb8",
+        "data/air-connectivity-to-the-us-2027.json": "32f1c39ec98b83d3f4bce9725ebe9ad44a140ef6ca8ed54081035d13cdb59809",
+        "research/air-connectivity-to-the-us-2027.html": "24970663c887c0da84e008197fa93df38cae72ad391e99199425c4950cc36e7d"
       }
     },
     {
@@ -2430,9 +2430,9 @@
         }
       ],
       "sha256": {
-        "data/us-migrant-stock-abroad-2027.csv": "d4c27948e7ea36a2ffd9c8933bf51886fcce23f7e5af1f5613e6f4777dacc0a3",
-        "data/us-migrant-stock-abroad-2027.json": "56c2b8ee6bc25e6d528d5f47f5447b05a9a2911e080def58d8d86ec044c2eef0",
-        "research/us-migrant-stock-abroad-2027.html": "9188328157e0db34aefde426dea8db90ba696b4d84f4de26cab6cd9b044323dd"
+        "data/us-migrant-stock-abroad-2027.csv": "65f635891a1f2695ad5a3e3519fdb9606b8698cd879493a3d8d5d7f2d3042517",
+        "data/us-migrant-stock-abroad-2027.json": "e783f2ec1dbcb6793651a5becb416ad29ae52093599391809e8d56a6d1803e59",
+        "research/us-migrant-stock-abroad-2027.html": "9a1348a8918d45584809b8fa68432b67bc785ae63c414f2b77032154f9e962aa"
       }
     },
     {
@@ -2793,9 +2793,9 @@
         }
       ],
       "sha256": {
-        "data/us-consular-footprint-2027.csv": "1acd9645d953b44d2dd20c0a58205b9045ee4ecba86f2a4019bc22dee277a3ea",
-        "data/us-consular-footprint-2027.json": "a957f2e2478d38fefc3ee02b9ca71747374db5d2a1116ab32f1c096a76895375",
-        "research/us-consular-footprint-2027.html": "bfea090c3c122a4d0f100d23360d110349019f1b2e4dac0f2dbba400bc3404b0"
+        "data/us-consular-footprint-2027.csv": "278c8669873c5829030ca9361de88bed6cd87d368bf3d2768412375410fa5eb6",
+        "data/us-consular-footprint-2027.json": "f93f865aecae3d986ae052b50396880a7c7eceb9957802d8ea1107559d6f84ef",
+        "research/us-consular-footprint-2027.html": "2b8373c51b987bd74ad506de669dc5d9b21a24a49f8101508be0470e738b5609"
       }
     },
     {
@@ -2875,9 +2875,9 @@
         }
       ],
       "sha256": {
-        "data/civic-and-internet-freedom-2027.csv": "91eef90ab618f08611fb65507c29c5572f961a1d11cff14431c53617c8a1f151",
-        "data/civic-and-internet-freedom-2027.json": "e97a9049b1907386d91363986bd4a896f6d9bc970fecbdcaf91e35701e14fd70",
-        "research/civic-and-internet-freedom-2027.html": "11cacd1a213b8abb0735b8967df84096564064488cf6fbe6b1ba93b5374a6f69"
+        "data/civic-and-internet-freedom-2027.csv": "e2943d7d19321453acbfbc099693b12c03c8f2c44c293d3b8dfaa8d32fa258be",
+        "data/civic-and-internet-freedom-2027.json": "3295e7ebdbd854ca8f9fc14712246b9dc85758f8ae327d5ab16e4cb5dc2622d4",
+        "research/civic-and-internet-freedom-2027.html": "5d97e866bbde612b2cc6a0a1efe214ef7d72fd5b51dce4755b0e879da0e839ee"
       }
     },
     {
@@ -2921,15 +2921,16 @@
         }
       ],
       "sha256": {
-        "data/daylight-and-us-market-hours-overlap-2027.csv": "eeee1d88d90dc0be70b84d53ee0fa162d0d5d74bc193ba53e172e890b7323d9f",
-        "data/daylight-and-us-market-hours-overlap-2027.json": "dd8fd80f3b7aa2151269e321860db14ed2eea0f82abc6ea640ffef19746b892b",
-        "research/daylight-and-us-market-hours-overlap-2027.html": "c860347720ee383b3cd60521986dc9add380057fe71336c49cba1dffbdcf4825"
+        "data/daylight-and-us-market-hours-overlap-2027.csv": "f84de1483adb4d656974e84604bab617453e06f753107be1088539b1ea68cb8e",
+        "data/daylight-and-us-market-hours-overlap-2027.json": "9a482507f8846ce3da3a5bdb06b5eef3373e4acd2b49eba213142d7c28853684",
+        "research/daylight-and-us-market-hours-overlap-2027.html": "c8d040dbd9f1e4d7304978f396d5a55b50524e7819c5539b54c965249ac70859"
       }
     }
   ],
   "patch_notes": [
-    "Dataset 34 (safety-and-stability-for-us-expats-2027): aligned gpi_score and gpi_rank for 9 countries to the verified IEP Global Peace Index 2026 report, correcting 3 corrupted ranks (Taiwan 42, Greece 53, South Africa 123) and updating 6 legacy GPI 2024 rows (Mongolia, Laos, Sri Lanka, Cambodia, Nepal, India). The Safe and Cheaper Than US KPI is now 61 / 111.",
-    "Dataset 47 (governance-and-corruption-2027): aligned the ti_cpi_reference_score column license label to CC BY-ND 4.0, matching the Transparency International CPI source license.",
-    "Research pages (index, changelog, pet import, safety and stability) match the live pastcustoms.com versions, which cite v2027.4.1 and show the corrected Dataset 34 KPI."
+    "v2027.4.2 corrects State Department advisory levels joined by FIPS instead of ISO, FATCA IGA dates against the US Treasury table, Nicaragua FATCA Model 2 agreement in substance, EU basic payment account right limited to the EU-27, UTC offsets from the IANA time zone database, SSA international direct deposit for Armenia, Namibia, and Oman, OpenFlights joins for Turkiye and Curacao, treaty age counted from entry into force and only for an active treaty, Hague Apostille dates from the HCCH status table, and Thailand apostille membership until entry into force on 2027-02-28.",
+    "Monaco has no State Department travel advisory in the official feed, so its advisory level and URL stay null.",
+    "Dependent safety, consular, settlement, ancestry, banking, daylight, and air scores and ranks were recomputed. Hub counts are 51 US tax treaties, 31 totalization agreements, 110/113 SSA IDD, 27/113 EU basic account right, 99/113 Hague Apostille, and 27/113 rabies titer.",
+    "France visitor and retirement visa floor is EUR 1,501.94 net per month (EUR 18,023.34 net per year), in force since December 1, 2026, about $1,605 at the dataset exchange rate. The previous EUR 1,426.30 figure was the November 2024 net SMIC. Mexico's MXN 79,771 / $3,973 floor is unchanged. France's lowest-cost legal residency score is 66.82 and its rank is 45."
   ]
 }
