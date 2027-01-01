@@ -1,0 +1,24 @@
+{
+ "tax": "51 US tax treaties (54 jurisdictions) · 31 Totalization agreements (34 jurisdictions) · 28 with both (31 jurisdictions)",
+ "visa": "54 Digital Nomad Visas · 59 Passive/Retirement · $320/mo lowest floor",
+ "ssa": "99/113 covered on $2,170 single · 84/113 on $3,355 couple · 110/113 IDD",
+ "citizenship": "69/113 full dual citizenship · 47/113 in 5 yrs or less · 2 yrs fastest (Dominican Republic, Argentina)",
+ "healthcare": "16/113 universal on residency · 30/113 statutory buy-in · $180/mo median age 40",
+ "banking": "78 Model 1 · 10 Model 2 · 25 No IGA · 27/113 EU basic account right",
+ "paperwork": "99/113 Hague Apostille · 77/113 require FBI check · 25 full US license exchange",
+ "family": "Median tuition $21,500/yr · family of 4 with 2 intl schools $3,951 to $15,115/mo",
+ "pet": "27/113 require rabies titer from US · 8/113 dog tapeworm treatment · 32/113 breed import bans",
+ "correlations_phase1": {
+  "internal_datasets_live": 30,
+  "countries_covered": 113,
+  "updated": "2026-12-24"
+ },
+ "correlations_phase2": {
+  "external_datasets_live": 30,
+  "total_correlation_datasets_live": 60,
+  "total_open_datasets_live": 70,
+  "countries_covered": 113,
+  "updated": "2026-12-24",
+  "summary": "30 internal + 30 external correlation studies live (70 total CC BY 4.0 datasets across 113 countries)"
+ }
+}

@@ -59,12 +59,12 @@
     ],
     "kpis": [
       {
-        "value": "47 / 113",
+        "value": "49 / 113",
         "label": "Level 1 Normal Precautions",
         "sub": "Safest US State Department tier"
       },
       {
-        "value": "77 / 113",
+        "value": "112 / 113",
         "label": "Live State Dept API Match",
         "sub": "Direct cadataapi.state.gov feed"
       },
@@ -293,7 +293,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 55,
+      "safety_composite_rank": 59,
       "safety_composite": 80.6,
       "homicide_per_100k": 1.39,
       "gpi_score": 1.725,
@@ -332,7 +332,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -341,12 +341,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 5,
+      "safety_composite_rank": 6,
       "safety_composite": 96.95,
       "homicide_per_100k": 2.58,
       "gpi_score": null,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-05-20",
       "price_level_index_us_100": 75.6,
       "components_used": "hom,adv"
     },
@@ -380,7 +380,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-24",
+          "year": "2026-12-01",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -389,12 +389,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 70,
-      "safety_composite": 73.97,
+      "safety_composite_rank": 38,
+      "safety_composite": 86.79,
       "homicide_per_100k": 10.72,
       "gpi_score": null,
-      "advisory_level": 2,
-      "state_dept_updated": "2026-08-24",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-12-01",
       "price_level_index_us_100": 81.2,
       "components_used": "hom,adv"
     },
@@ -437,7 +437,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 41,
+      "safety_composite_rank": 45,
       "safety_composite": 82.9,
       "homicide_per_100k": 4.49,
       "gpi_score": 1.922,
@@ -485,7 +485,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 56,
+      "safety_composite_rank": 60,
       "safety_composite": 78.15,
       "homicide_per_100k": 2.21,
       "gpi_score": 1.825,
@@ -524,7 +524,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -533,12 +533,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 3,
+      "safety_composite_rank": 4,
       "safety_composite": 97.76,
       "homicide_per_100k": 1.94,
       "gpi_score": null,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-19",
       "price_level_index_us_100": 84.5,
       "components_used": "hom,adv"
     },
@@ -572,7 +572,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-20",
+          "year": "2026-08-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -581,12 +581,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 19,
+      "safety_composite_rank": 22,
       "safety_composite": 91.56,
       "homicide_per_100k": 0.85,
       "gpi_score": 1.602,
       "advisory_level": 1,
-      "state_dept_updated": "2026-08-20",
+      "state_dept_updated": "2026-08-17",
       "price_level_index_us_100": 94.4,
       "components_used": "hom,gpi,adv"
     },
@@ -620,7 +620,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -629,12 +629,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 11,
+      "safety_composite_rank": 13,
       "safety_composite": 94.76,
       "homicide_per_100k": 0.88,
       "gpi_score": 1.421,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-20",
       "price_level_index_us_100": 84.8,
       "components_used": "hom,gpi,adv"
     },
@@ -668,7 +668,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -677,14 +677,14 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": null,
-      "safety_composite": null,
+      "safety_composite_rank": 100,
+      "safety_composite": 47.16,
       "homicide_per_100k": 32.2,
       "gpi_score": null,
-      "advisory_level": null,
-      "state_dept_updated": null,
+      "advisory_level": 2,
+      "state_dept_updated": "2026-07-27",
       "price_level_index_us_100": 109.0,
-      "components_used": "insufficient_coverage"
+      "components_used": "hom,adv"
     },
     {
       "slug": "bahrain",
@@ -716,7 +716,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-11",
+          "year": "2026-10-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -725,12 +725,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 64,
-      "safety_composite": 74.33,
+      "safety_composite_rank": 89,
+      "safety_composite": 65.99,
       "homicide_per_100k": 0.2,
       "gpi_score": 2.131,
-      "advisory_level": 2,
-      "state_dept_updated": "2026-03-11",
+      "advisory_level": 3,
+      "state_dept_updated": "2026-10-22",
       "price_level_index_us_100": 48.8,
       "components_used": "hom,gpi,adv"
     },
@@ -773,7 +773,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 57,
+      "safety_composite_rank": 61,
       "safety_composite": 78.07,
       "homicide_per_100k": 7.44,
       "gpi_score": null,
@@ -821,7 +821,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 40,
+      "safety_composite_rank": 44,
       "safety_composite": 82.93,
       "homicide_per_100k": 1.08,
       "gpi_score": 1.608,
@@ -860,7 +860,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -874,7 +874,7 @@
       "homicide_per_100k": 28.06,
       "gpi_score": null,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-03-11",
       "price_level_index_us_100": 54.4,
       "components_used": "hom,adv"
     },
@@ -908,7 +908,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-07",
+          "year": "2026-11-30",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -917,12 +917,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 97,
-      "safety_composite": 53.99,
+      "safety_composite_rank": 20,
+      "safety_composite": 92.46,
       "homicide_per_100k": 6.18,
       "gpi_score": null,
-      "advisory_level": 4,
-      "state_dept_updated": "2026-05-07",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-11-30",
       "price_level_index_us_100": 144.1,
       "components_used": "hom,adv"
     },
@@ -956,7 +956,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-28",
+          "year": "2026-08-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -965,12 +965,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 95,
-      "safety_composite": 55.61,
+      "safety_composite_rank": 74,
+      "safety_composite": 72.27,
       "homicide_per_100k": 4.42,
       "gpi_score": 2.054,
-      "advisory_level": 4,
-      "state_dept_updated": "2025-12-28",
+      "advisory_level": 2,
+      "state_dept_updated": "2026-08-17",
       "price_level_index_us_100": 39.1,
       "components_used": "hom,gpi,adv"
     },
@@ -1004,7 +1004,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-10-22",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1013,12 +1013,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 72,
-      "safety_composite": 73.0,
+      "safety_composite_rank": 39,
+      "safety_composite": 85.83,
       "homicide_per_100k": 1.22,
       "gpi_score": null,
-      "advisory_level": 3,
-      "state_dept_updated": "2026-10-22",
+      "advisory_level": 2,
+      "state_dept_updated": "2026-08-26",
       "price_level_index_us_100": 44.3,
       "components_used": "hom,adv"
     },
@@ -1061,7 +1061,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 96,
+      "safety_composite_rank": 97,
       "safety_composite": 55.24,
       "homicide_per_100k": 19.28,
       "gpi_score": 2.333,
@@ -1100,7 +1100,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-07-29",
+          "year": "2025-10-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1109,12 +1109,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 43,
-      "safety_composite": 82.57,
+      "safety_composite_rank": 26,
+      "safety_composite": 90.9,
       "homicide_per_100k": 1.09,
       "gpi_score": 1.628,
-      "advisory_level": 2,
-      "state_dept_updated": "2026-07-29",
+      "advisory_level": 1,
+      "state_dept_updated": "2025-10-08",
       "price_level_index_us_100": 23.9,
       "components_used": "hom,gpi,adv"
     },
@@ -1148,7 +1148,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-09-14",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1157,12 +1157,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 66,
-      "safety_composite": 74.23,
+      "safety_composite_rank": 94,
+      "safety_composite": 60.35,
       "homicide_per_100k": null,
       "gpi_score": 2.028,
-      "advisory_level": 1,
-      "state_dept_updated": null,
+      "advisory_level": 2,
+      "state_dept_updated": "2026-09-14",
       "price_level_index_us_100": 36.7,
       "components_used": "gpi,adv"
     },
@@ -1205,7 +1205,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 18,
+      "safety_composite_rank": 21,
       "safety_composite": 92.02,
       "homicide_per_100k": 1.98,
       "gpi_score": 1.525,
@@ -1253,7 +1253,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 20,
+      "safety_composite_rank": 23,
       "safety_composite": 91.44,
       "homicide_per_100k": 6.99,
       "gpi_score": null,
@@ -1292,7 +1292,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1301,12 +1301,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 12,
+      "safety_composite_rank": 14,
       "safety_composite": 94.72,
       "homicide_per_100k": 4.37,
       "gpi_score": null,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-05-20",
       "price_level_index_us_100": 140.1,
       "components_used": "hom,adv"
     },
@@ -1340,7 +1340,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-18",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1349,12 +1349,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 63,
+      "safety_composite_rank": 66,
       "safety_composite": 74.77,
       "homicide_per_100k": 6.35,
       "gpi_score": 1.826,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-18",
       "price_level_index_us_100": 51.2,
       "components_used": "hom,gpi,adv"
     },
@@ -1397,7 +1397,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 107,
+      "safety_composite_rank": 109,
       "safety_composite": 35.17,
       "homicide_per_100k": 24.91,
       "gpi_score": 2.735,
@@ -1436,7 +1436,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-04-01",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1445,12 +1445,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 89,
+      "safety_composite_rank": 91,
       "safety_composite": 64.92,
       "homicide_per_100k": 17.75,
       "gpi_score": 1.86,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-04-01",
       "price_level_index_us_100": 62.5,
       "components_used": "hom,gpi,adv"
     },
@@ -1493,7 +1493,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 21,
+      "safety_composite_rank": 24,
       "safety_composite": 91.41,
       "homicide_per_100k": 0.67,
       "gpi_score": 1.619,
@@ -1532,7 +1532,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1545,8 +1545,8 @@
       "safety_composite": null,
       "homicide_per_100k": null,
       "gpi_score": null,
-      "advisory_level": null,
-      "state_dept_updated": null,
+      "advisory_level": 1,
+      "state_dept_updated": "2026-09-08",
       "price_level_index_us_100": 78.7,
       "components_used": "insufficient_coverage"
     },
@@ -1589,7 +1589,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 36,
+      "safety_composite_rank": 40,
       "safety_composite": 85.08,
       "homicide_per_100k": 0.82,
       "gpi_score": 1.967,
@@ -1628,7 +1628,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-01-07",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1637,12 +1637,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 16,
+      "safety_composite_rank": 18,
       "safety_composite": 93.14,
       "homicide_per_100k": 0.77,
       "gpi_score": 1.517,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-01-07",
       "price_level_index_us_100": 67.0,
       "components_used": "hom,gpi,adv"
     },
@@ -1676,7 +1676,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-11-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1685,12 +1685,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 37,
+      "safety_composite_rank": 41,
       "safety_composite": 84.98,
       "homicide_per_100k": 0.84,
       "gpi_score": 1.504,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-11-22",
       "price_level_index_us_100": 104.5,
       "components_used": "hom,gpi,adv"
     },
@@ -1724,7 +1724,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1733,12 +1733,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 87,
+      "safety_composite_rank": 88,
       "safety_composite": 66.39,
       "homicide_per_100k": 27.06,
       "gpi_score": null,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-05-19",
       "price_level_index_us_100": 57.7,
       "components_used": "hom,adv"
     },
@@ -1772,7 +1772,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-19",
+          "year": "2025-06-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1781,12 +1781,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 62,
-      "safety_composite": 75.62,
+      "safety_composite_rank": 86,
+      "safety_composite": 67.29,
       "homicide_per_100k": 10.92,
       "gpi_score": 2.038,
-      "advisory_level": 1,
-      "state_dept_updated": "2026-05-19",
+      "advisory_level": 2,
+      "state_dept_updated": "2025-06-11",
       "price_level_index_us_100": 38.4,
       "components_used": "hom,gpi,adv"
     },
@@ -1829,7 +1829,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 108,
+      "safety_composite_rank": 110,
       "safety_composite": 30.11,
       "homicide_per_100k": 45.72,
       "gpi_score": 2.539,
@@ -1877,7 +1877,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 73,
+      "safety_composite_rank": 71,
       "safety_composite": 72.44,
       "homicide_per_100k": 1.31,
       "gpi_score": 2.186,
@@ -1916,7 +1916,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-24",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1925,12 +1925,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 68,
+      "safety_composite_rank": 69,
       "safety_composite": 74.04,
       "homicide_per_100k": 7.9,
       "gpi_score": 2.264,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-06-24",
       "price_level_index_us_100": 46.9,
       "components_used": "hom,gpi,adv"
     },
@@ -1964,7 +1964,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1973,12 +1973,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "sovereign (UK-wide)",
       "uk_national_proxy": true,
-      "safety_composite_rank": 51,
+      "safety_composite_rank": 54,
       "safety_composite": 80.73,
       "homicide_per_100k": 1.12,
       "gpi_score": 1.73,
       "advisory_level": 2,
-      "state_dept_updated": "2026-03-29",
+      "state_dept_updated": "2026-09-08",
       "price_level_index_us_100": 92.4,
       "components_used": "hom,gpi,adv"
     },
@@ -2012,7 +2012,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-30",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2021,12 +2021,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 24,
+      "safety_composite_rank": 27,
       "safety_composite": 90.63,
       "homicide_per_100k": 1.54,
       "gpi_score": 1.623,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-03-30",
       "price_level_index_us_100": 75.9,
       "components_used": "hom,gpi,adv"
     },
@@ -2069,7 +2069,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 4,
+      "safety_composite_rank": 5,
       "safety_composite": 97.61,
       "homicide_per_100k": 2.06,
       "gpi_score": null,
@@ -2117,7 +2117,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 14,
+      "safety_composite_rank": 16,
       "safety_composite": 93.66,
       "homicide_per_100k": 0.98,
       "gpi_score": 1.478,
@@ -2165,7 +2165,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 65,
+      "safety_composite_rank": 67,
       "safety_composite": 74.26,
       "homicide_per_100k": 1.34,
       "gpi_score": 2.083,
@@ -2204,7 +2204,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-03-12",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2213,12 +2213,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 46,
+      "safety_composite_rank": 50,
       "safety_composite": 82.33,
       "homicide_per_100k": 2.03,
       "gpi_score": 2.066,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2025-03-12",
       "price_level_index_us_100": 39.7,
       "components_used": "hom,gpi,adv"
     },
@@ -2252,7 +2252,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-05-12",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2261,12 +2261,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 47,
+      "safety_composite_rank": 51,
       "safety_composite": 82.2,
       "homicide_per_100k": 0.91,
       "gpi_score": 1.657,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2025-05-12",
       "price_level_index_us_100": 81.2,
       "components_used": "hom,gpi,adv"
     },
@@ -2309,7 +2309,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 60,
+      "safety_composite_rank": 65,
       "safety_composite": 76.35,
       "homicide_per_100k": 1.83,
       "gpi_score": 1.943,
@@ -2357,7 +2357,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 34,
+      "safety_composite_rank": 36,
       "safety_composite": 87.54,
       "homicide_per_100k": 0.84,
       "gpi_score": 1.828,
@@ -2396,7 +2396,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-01-04",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2405,12 +2405,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 80,
+      "safety_composite_rank": 79,
       "safety_composite": 70.29,
       "homicide_per_100k": 13.67,
       "gpi_score": null,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-01-04",
       "price_level_index_us_100": 61.8,
       "components_used": "hom,adv"
     },
@@ -2492,7 +2492,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-24",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2506,7 +2506,7 @@
       "homicide_per_100k": 31.44,
       "gpi_score": 2.075,
       "advisory_level": 3,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-24",
       "price_level_index_us_100": 48.6,
       "components_used": "hom,gpi,adv"
     },
@@ -2549,7 +2549,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 35,
+      "safety_composite_rank": 37,
       "safety_composite": 86.89,
       "homicide_per_100k": 0.38,
       "gpi_score": null,
@@ -2597,7 +2597,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 17,
+      "safety_composite_rank": 19,
       "safety_composite": 92.8,
       "homicide_per_100k": 0.72,
       "gpi_score": 1.538,
@@ -2636,7 +2636,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-25",
+          "year": "2026-05-04",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2645,12 +2645,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 45,
-      "safety_composite": 82.4,
+      "safety_composite_rank": 2,
+      "safety_composite": 99.06,
       "homicide_per_100k": 1.29,
       "gpi_score": 1.161,
-      "advisory_level": 3,
-      "state_dept_updated": "2026-08-25",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-05-04",
       "price_level_index_us_100": 129.7,
       "components_used": "hom,gpi,adv"
     },
@@ -2693,7 +2693,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 84,
+      "safety_composite_rank": 83,
       "safety_composite": 68.85,
       "homicide_per_100k": 2.82,
       "gpi_score": 2.319,
@@ -2741,7 +2741,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 58,
+      "safety_composite_rank": 62,
       "safety_composite": 78.04,
       "homicide_per_100k": 0.3,
       "gpi_score": 1.918,
@@ -2780,7 +2780,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2789,12 +2789,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 7,
+      "safety_composite_rank": 9,
       "safety_composite": 95.84,
       "homicide_per_100k": 0.65,
       "gpi_score": 1.371,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-03-19",
       "price_level_index_us_100": 102.1,
       "components_used": "hom,gpi,adv"
     },
@@ -2828,7 +2828,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-10-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2837,12 +2837,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 100,
+      "safety_composite_rank": 101,
       "safety_composite": 47.12,
       "homicide_per_100k": 1.63,
       "gpi_score": 3.124,
       "advisory_level": 3,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-10-22",
       "price_level_index_us_100": 105.9,
       "components_used": "hom,gpi,adv"
     },
@@ -2885,7 +2885,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 49,
+      "safety_composite_rank": 53,
       "safety_composite": 81.5,
       "homicide_per_100k": 0.57,
       "gpi_score": 1.712,
@@ -2933,7 +2933,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 106,
+      "safety_composite_rank": 107,
       "safety_composite": 38.15,
       "homicide_per_100k": 49.44,
       "gpi_score": 1.919,
@@ -2972,7 +2972,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-11-29",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2981,12 +2981,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 13,
+      "safety_composite_rank": 15,
       "safety_composite": 94.08,
       "homicide_per_100k": 0.23,
       "gpi_score": 1.489,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-11-29",
       "price_level_index_us_100": 69.0,
       "components_used": "hom,gpi,adv"
     },
@@ -3029,7 +3029,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 82,
+      "safety_composite_rank": 81,
       "safety_composite": 69.24,
       "homicide_per_100k": 0.99,
       "gpi_score": 1.913,
@@ -3077,7 +3077,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 94,
+      "safety_composite_rank": 96,
       "safety_composite": 56.56,
       "homicide_per_100k": 4.87,
       "gpi_score": 2.447,
@@ -3125,7 +3125,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 88,
+      "safety_composite_rank": 90,
       "safety_composite": 65.31,
       "homicide_per_100k": null,
       "gpi_score": 1.861,
@@ -3164,7 +3164,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3173,12 +3173,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 25,
+      "safety_composite_rank": 28,
       "safety_composite": 90.46,
       "homicide_per_100k": 2.5,
       "gpi_score": 1.589,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-03-31",
       "price_level_index_us_100": 62.4,
       "components_used": "hom,gpi,adv"
     },
@@ -3212,7 +3212,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-16",
+          "year": "2026-04-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3221,12 +3221,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 50,
-      "safety_composite": 81.46,
+      "safety_composite_rank": 32,
+      "safety_composite": 89.8,
       "homicide_per_100k": 2.63,
       "gpi_score": 1.62,
-      "advisory_level": 2,
-      "state_dept_updated": "2026-06-16",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-04-27",
       "price_level_index_us_100": 62.1,
       "components_used": "hom,gpi,adv"
     },
@@ -3269,7 +3269,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 2,
+      "safety_composite_rank": 3,
       "safety_composite": 98.26,
       "homicide_per_100k": 1.53,
       "gpi_score": null,
@@ -3317,7 +3317,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 15,
+      "safety_composite_rank": 17,
       "safety_composite": 93.24,
       "homicide_per_100k": 0.73,
       "gpi_score": 1.513,
@@ -3404,7 +3404,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-12-10",
+          "year": "2025-12-07",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3413,12 +3413,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 69,
-      "safety_composite": 74.02,
+      "safety_composite_rank": 49,
+      "safety_composite": 82.36,
       "homicide_per_100k": 2.27,
       "gpi_score": 1.586,
-      "advisory_level": 3,
-      "state_dept_updated": "2026-12-10",
+      "advisory_level": 2,
+      "state_dept_updated": "2025-12-07",
       "price_level_index_us_100": 43.7,
       "components_used": "hom,gpi,adv"
     },
@@ -3461,7 +3461,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 101,
+      "safety_composite_rank": 102,
       "safety_composite": 45.06,
       "homicide_per_100k": 24.86,
       "gpi_score": 2.65,
@@ -3500,7 +3500,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-09-03",
+          "year": "2026",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3513,8 +3513,8 @@
       "safety_composite": null,
       "homicide_per_100k": null,
       "gpi_score": null,
-      "advisory_level": 3,
-      "state_dept_updated": "2026-09-03",
+      "advisory_level": null,
+      "state_dept_updated": null,
       "price_level_index_us_100": null,
       "components_used": "insufficient_coverage"
     },
@@ -3548,7 +3548,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-28",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3557,12 +3557,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 39,
+      "safety_composite_rank": 43,
       "safety_composite": 83.12,
       "homicide_per_100k": 5.92,
       "gpi_score": 1.845,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-07-28",
       "price_level_index_us_100": 33.3,
       "components_used": "hom,gpi,adv"
     },
@@ -3596,7 +3596,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3605,12 +3605,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 26,
+      "safety_composite_rank": 29,
       "safety_composite": 90.36,
       "homicide_per_100k": 0.79,
       "gpi_score": 1.672,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-26",
       "price_level_index_us_100": 49.5,
       "components_used": "hom,gpi,adv"
     },
@@ -3644,7 +3644,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-04",
+          "year": "2026-09-03",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3653,12 +3653,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 59,
+      "safety_composite_rank": 63,
       "safety_composite": 77.45,
       "homicide_per_100k": 1.71,
       "gpi_score": 1.887,
       "advisory_level": 2,
-      "state_dept_updated": "2025-12-04",
+      "state_dept_updated": "2026-09-03",
       "price_level_index_us_100": 42.3,
       "components_used": "hom,gpi,adv"
     },
@@ -3692,7 +3692,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-14",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3701,12 +3701,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 81,
+      "safety_composite_rank": 80,
       "safety_composite": 70.01,
       "homicide_per_100k": 11.21,
       "gpi_score": 1.872,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-05-14",
       "price_level_index_us_100": 41.3,
       "components_used": "hom,gpi,adv"
     },
@@ -3749,7 +3749,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 71,
+      "safety_composite_rank": 70,
       "safety_composite": 73.86,
       "homicide_per_100k": 2.13,
       "gpi_score": 2.069,
@@ -3797,7 +3797,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 38,
+      "safety_composite_rank": 42,
       "safety_composite": 84.0,
       "homicide_per_100k": 0.69,
       "gpi_score": 1.566,
@@ -3845,7 +3845,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 8,
+      "safety_composite_rank": 10,
       "safety_composite": 95.68,
       "homicide_per_100k": 1.46,
       "gpi_score": 1.343,
@@ -3884,7 +3884,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-11",
+          "year": "2026-05-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3893,12 +3893,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 93,
+      "safety_composite_rank": 95,
       "safety_composite": 57.37,
       "homicide_per_100k": 11.35,
       "gpi_score": 2.107,
       "advisory_level": 3,
-      "state_dept_updated": "2026-06-11",
+      "state_dept_updated": "2026-05-13",
       "price_level_index_us_100": 37.0,
       "components_used": "hom,gpi,adv"
     },
@@ -3941,7 +3941,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 33,
+      "safety_composite_rank": 35,
       "safety_composite": 87.62,
       "homicide_per_100k": 1.53,
       "gpi_score": 1.792,
@@ -3980,7 +3980,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3989,12 +3989,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "sovereign (UK-wide)",
       "uk_national_proxy": true,
-      "safety_composite_rank": 51,
+      "safety_composite_rank": 54,
       "safety_composite": 80.73,
       "homicide_per_100k": 1.12,
       "gpi_score": 1.73,
       "advisory_level": 2,
-      "state_dept_updated": "2026-03-29",
+      "state_dept_updated": "2026-09-08",
       "price_level_index_us_100": 92.4,
       "components_used": "hom,gpi,adv"
     },
@@ -4037,7 +4037,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 28,
+      "safety_composite_rank": 31,
       "safety_composite": 90.13,
       "homicide_per_100k": 0.72,
       "gpi_score": 1.688,
@@ -4076,7 +4076,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-12-10",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4085,12 +4085,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 78,
+      "safety_composite_rank": 77,
       "safety_composite": 71.05,
       "homicide_per_100k": 0.14,
       "gpi_score": 1.85,
       "advisory_level": 3,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-12-10",
       "price_level_index_us_100": 47.3,
       "components_used": "hom,gpi,adv"
     },
@@ -4133,11 +4133,11 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 61,
-      "safety_composite": 76.08,
+      "safety_composite_rank": 84,
+      "safety_composite": 67.75,
       "homicide_per_100k": 11.71,
       "gpi_score": 1.976,
-      "advisory_level": 1,
+      "advisory_level": 2,
       "state_dept_updated": "2026-08-18",
       "price_level_index_us_100": 49.7,
       "components_used": "hom,gpi,adv"
@@ -4172,7 +4172,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-18",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4181,12 +4181,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 48,
+      "safety_composite_rank": 52,
       "safety_composite": 81.76,
       "homicide_per_100k": 6.78,
       "gpi_score": 1.882,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-18",
       "price_level_index_us_100": 38.1,
       "components_used": "hom,gpi,adv"
     },
@@ -4268,7 +4268,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4277,12 +4277,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 77,
+      "safety_composite_rank": 76,
       "safety_composite": 71.65,
       "homicide_per_100k": 4.35,
       "gpi_score": 2.092,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-08-31",
       "price_level_index_us_100": 35.7,
       "components_used": "hom,gpi,adv"
     },
@@ -4325,7 +4325,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 22,
+      "safety_composite_rank": 25,
       "safety_composite": 91.36,
       "homicide_per_100k": 0.8,
       "gpi_score": 1.615,
@@ -4364,7 +4364,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-12-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4373,12 +4373,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 10,
+      "safety_composite_rank": 12,
       "safety_composite": 94.79,
       "homicide_per_100k": 0.72,
       "gpi_score": 1.427,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2025-12-22",
       "price_level_index_us_100": 64.9,
       "components_used": "hom,gpi,adv"
     },
@@ -4421,7 +4421,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 67,
+      "safety_composite_rank": 68,
       "safety_composite": 74.15,
       "homicide_per_100k": 0.07,
       "gpi_score": 1.676,
@@ -4469,7 +4469,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 30,
+      "safety_composite_rank": 33,
       "safety_composite": 88.03,
       "homicide_per_100k": 1.11,
       "gpi_score": 1.788,
@@ -4517,7 +4517,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 91,
+      "safety_composite_rank": 93,
       "safety_composite": 61.99,
       "homicide_per_100k": 3.61,
       "gpi_score": 2.2,
@@ -4556,7 +4556,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-04-28",
+          "year": "2026-07-06",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4565,12 +4565,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 109,
-      "safety_composite": 0.0,
+      "safety_composite_rank": 106,
+      "safety_composite": 38.46,
       "homicide_per_100k": 64.16,
       "gpi_score": null,
-      "advisory_level": 4,
-      "state_dept_updated": "2025-04-28",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-07-06",
       "price_level_index_us_100": 79.5,
       "components_used": "hom,adv"
     },
@@ -4604,7 +4604,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-09",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4618,7 +4618,7 @@
       "homicide_per_100k": 39.04,
       "gpi_score": null,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-07-09",
       "price_level_index_us_100": 59.1,
       "components_used": "hom,adv"
     },
@@ -4661,7 +4661,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 86,
+      "safety_composite_rank": 87,
       "safety_composite": 66.53,
       "homicide_per_100k": 0.94,
       "gpi_score": 2.067,
@@ -4700,7 +4700,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4709,12 +4709,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "sovereign (UK-wide)",
       "uk_national_proxy": true,
-      "safety_composite_rank": 51,
+      "safety_composite_rank": 54,
       "safety_composite": 80.73,
       "homicide_per_100k": 1.12,
       "gpi_score": 1.73,
       "advisory_level": 2,
-      "state_dept_updated": "2026-03-29",
+      "state_dept_updated": "2026-09-08",
       "price_level_index_us_100": 92.4,
       "components_used": "hom,gpi,adv"
     },
@@ -4748,7 +4748,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-28",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4757,12 +4757,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 92,
-      "safety_composite": 60.53,
+      "safety_composite_rank": 64,
+      "safety_composite": 77.2,
       "homicide_per_100k": 1.31,
       "gpi_score": 1.919,
-      "advisory_level": 4,
-      "state_dept_updated": "2025-12-28",
+      "advisory_level": 2,
+      "state_dept_updated": "2026-08-26",
       "price_level_index_us_100": 50.9,
       "components_used": "hom,gpi,adv"
     },
@@ -4796,7 +4796,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-11-30",
+          "year": "2026-03-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4805,12 +4805,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 9,
+      "safety_composite_rank": 11,
       "safety_composite": 95.11,
       "homicide_per_100k": 0.07,
       "gpi_score": 1.435,
       "advisory_level": 1,
-      "state_dept_updated": "2025-11-30",
+      "state_dept_updated": "2026-03-08",
       "price_level_index_us_100": 78.3,
       "components_used": "hom,gpi,adv"
     },
@@ -4844,7 +4844,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-02-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4853,12 +4853,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 27,
+      "safety_composite_rank": 30,
       "safety_composite": 90.29,
       "homicide_per_100k": 1.12,
       "gpi_score": 1.661,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-02-11",
       "price_level_index_us_100": 63.9,
       "components_used": "hom,gpi,adv"
     },
@@ -4901,7 +4901,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 6,
+      "safety_composite_rank": 8,
       "safety_composite": 95.94,
       "homicide_per_100k": 0.57,
       "gpi_score": 1.369,
@@ -4940,7 +4940,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2023-07-30",
+          "year": "2025-05-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4949,12 +4949,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 103,
-      "safety_composite": 44.19,
+      "safety_composite_rank": 108,
+      "safety_composite": 35.86,
       "homicide_per_100k": 43.72,
       "gpi_score": 2.308,
-      "advisory_level": 1,
-      "state_dept_updated": "2023-07-30",
+      "advisory_level": 2,
+      "state_dept_updated": "2025-05-26",
       "price_level_index_us_100": 43.3,
       "components_used": "hom,gpi,adv"
     },
@@ -4988,7 +4988,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2024-12-01",
+          "year": "2025-05-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4997,12 +4997,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 32,
+      "safety_composite_rank": 34,
       "safety_composite": 87.64,
       "homicide_per_100k": 0.48,
       "gpi_score": 1.839,
       "advisory_level": 1,
-      "state_dept_updated": "2024-12-01",
+      "state_dept_updated": "2025-05-27",
       "price_level_index_us_100": 61.9,
       "components_used": "hom,gpi,adv"
     },
@@ -5036,7 +5036,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-24",
+          "year": "2026-07-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5045,12 +5045,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 23,
-      "safety_composite": 90.76,
+      "safety_composite_rank": 48,
+      "safety_composite": 82.43,
       "homicide_per_100k": 0.69,
       "gpi_score": 1.654,
-      "advisory_level": 1,
-      "state_dept_updated": "2026-06-24",
+      "advisory_level": 2,
+      "state_dept_updated": "2026-07-31",
       "price_level_index_us_100": 68.7,
       "components_used": "hom,gpi,adv"
     },
@@ -5084,7 +5084,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-10-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5093,12 +5093,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 79,
+      "safety_composite_rank": 78,
       "safety_composite": 70.66,
       "homicide_per_100k": 3.31,
       "gpi_score": 2.195,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2025-10-13",
       "price_level_index_us_100": 27.0,
       "components_used": "hom,gpi,adv"
     },
@@ -5132,7 +5132,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-08",
+          "year": "2026-05-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5141,12 +5141,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 29,
-      "safety_composite": 89.0,
+      "safety_composite_rank": 58,
+      "safety_composite": 80.67,
       "homicide_per_100k": 1.15,
       "gpi_score": 1.732,
-      "advisory_level": 1,
-      "state_dept_updated": "2025-12-08",
+      "advisory_level": 2,
+      "state_dept_updated": "2026-05-17",
       "price_level_index_us_100": 90.5,
       "components_used": "hom,gpi,adv"
     },
@@ -5180,7 +5180,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-10-18",
+          "year": "2026-08-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5189,12 +5189,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 31,
-      "safety_composite": 87.69,
+      "safety_composite_rank": 7,
+      "safety_composite": 96.03,
       "homicide_per_100k": 0.6,
       "gpi_score": 1.363,
-      "advisory_level": 2,
-      "state_dept_updated": "2026-10-18",
+      "advisory_level": 1,
+      "state_dept_updated": "2026-08-13",
       "price_level_index_us_100": 128.2,
       "components_used": "hom,gpi,adv"
     },
@@ -5237,7 +5237,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 44,
+      "safety_composite_rank": 47,
       "safety_composite": 82.47,
       "homicide_per_100k": null,
       "gpi_score": 1.751,
@@ -5285,7 +5285,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 75,
+      "safety_composite_rank": 73,
       "safety_composite": 72.35,
       "homicide_per_100k": 3.75,
       "gpi_score": 2.08,
@@ -5333,7 +5333,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 74,
+      "safety_composite_rank": 72,
       "safety_composite": 72.43,
       "homicide_per_100k": null,
       "gpi_score": 2.089,
@@ -5372,7 +5372,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-20",
+          "year": "2026-12-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5381,12 +5381,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 102,
+      "safety_composite_rank": 103,
       "safety_composite": 44.74,
       "homicide_per_100k": 40.44,
       "gpi_score": 1.959,
       "advisory_level": 2,
-      "state_dept_updated": "2026-05-20",
+      "state_dept_updated": "2026-12-17",
       "price_level_index_us_100": 56.9,
       "components_used": "hom,gpi,adv"
     },
@@ -5420,7 +5420,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5429,12 +5429,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 90,
+      "safety_composite_rank": 92,
       "safety_composite": 63.41,
       "homicide_per_100k": 3.23,
       "gpi_score": 2.605,
       "advisory_level": 2,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-06-08",
       "price_level_index_us_100": 45.0,
       "components_used": "hom,gpi,adv"
     },
@@ -5468,7 +5468,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-06",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5477,14 +5477,14 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": null,
-      "safety_composite": null,
+      "safety_composite_rank": 111,
+      "safety_composite": 25.64,
       "homicide_per_100k": 76.34,
       "gpi_score": null,
-      "advisory_level": null,
-      "state_dept_updated": null,
+      "advisory_level": 2,
+      "state_dept_updated": "2026-07-06",
       "price_level_index_us_100": 131.7,
-      "components_used": "insufficient_coverage"
+      "components_used": "hom,adv"
     },
     {
       "slug": "united-arab-emirates",
@@ -5525,7 +5525,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 83,
+      "safety_composite_rank": 82,
       "safety_composite": 69.23,
       "homicide_per_100k": 0.69,
       "gpi_score": 1.927,
@@ -5573,7 +5573,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 76,
+      "safety_composite_rank": 75,
       "safety_composite": 72.08,
       "homicide_per_100k": 11.25,
       "gpi_score": 1.754,
@@ -5612,7 +5612,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-23",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5621,12 +5621,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "safety_composite_rank": 42,
+      "safety_composite_rank": 46,
       "safety_composite": 82.86,
       "homicide_per_100k": null,
       "gpi_score": 1.738,
       "advisory_level": 1,
-      "state_dept_updated": null,
+      "state_dept_updated": "2026-06-23",
       "price_level_index_us_100": 29.6,
       "components_used": "gpi,adv"
     },
@@ -5660,7 +5660,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5669,12 +5669,12 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "sovereign (UK-wide)",
       "uk_national_proxy": true,
-      "safety_composite_rank": 51,
+      "safety_composite_rank": 54,
       "safety_composite": 80.73,
       "homicide_per_100k": 1.12,
       "gpi_score": 1.73,
       "advisory_level": 2,
-      "state_dept_updated": "2026-03-29",
+      "state_dept_updated": "2026-09-08",
       "price_level_index_us_100": 92.4,
       "components_used": "hom,gpi,adv"
     }

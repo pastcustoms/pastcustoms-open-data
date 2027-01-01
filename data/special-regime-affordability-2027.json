@@ -2265,7 +2265,7 @@
       "regime_available": true,
       "special_expat_regime": "Impatriate Tax Regime (Art. 155 B CGI)",
       "us_income_tax_treaty": true,
-      "entry_floor_usd": 1524,
+      "entry_floor_usd": 1605,
       "regime_value_index": 47.2,
       "regime_affordability_rank": 79
     },

@@ -690,7 +690,7 @@
       "remittances_pct_gdp": 5.37,
       "migrant_share_per_price_level": 22.44,
       "single_monthly_surplus_usd": 1262,
-      "ssa_idd_available": "Yes",
+      "ssa_idd_available": "No",
       "us_income_tax_treaty": true,
       "ssa_totalization": false,
       "retiree_density_rank": 31
@@ -6390,7 +6390,7 @@
       "remittances_pct_gdp": 0.86,
       "migrant_share_per_price_level": 9.2,
       "single_monthly_surplus_usd": 1255,
-      "ssa_idd_available": "Yes",
+      "ssa_idd_available": "No",
       "us_income_tax_treaty": false,
       "ssa_totalization": false,
       "retiree_density_rank": 76
@@ -7070,7 +7070,7 @@
       "remittances_pct_gdp": 0.04,
       "migrant_share_per_price_level": 91.33,
       "single_monthly_surplus_usd": 1112,
-      "ssa_idd_available": "Yes",
+      "ssa_idd_available": "No",
       "us_income_tax_treaty": false,
       "ssa_totalization": false,
       "retiree_density_rank": 5

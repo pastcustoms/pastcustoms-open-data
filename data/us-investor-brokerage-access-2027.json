@@ -1254,7 +1254,7 @@
       "tax_system": "Worldwide",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "brazil",
@@ -2473,7 +2473,7 @@
       "tax_system": "Territorial",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "england",
@@ -2666,7 +2666,7 @@
       "tax_system": "Worldwide",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "finland",
@@ -2991,7 +2991,7 @@
       "tax_system": "Worldwide",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "greece",
@@ -3956,7 +3956,7 @@
       "tax_system": "Territorial",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "kenya",
@@ -4022,7 +4022,7 @@
       "tax_system": "Territorial",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "laos",
@@ -4667,7 +4667,7 @@
       "tax_system": "Worldwide",
       "top_pit_pct": 20.0,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "montenegro",
@@ -4860,7 +4860,7 @@
       "tax_system": "Territorial",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "nepal",
@@ -5112,14 +5112,14 @@
       ],
       "receipts_count": 9,
       "oldest_verified_date": "2026-12-20",
-      "investor_access_score": 30.0,
+      "investor_access_score": 38.0,
       "brokerage_friction_class": "Moderate",
       "treaty_withholding_relief": false,
-      "fatca_iga_model": "No IGA",
+      "fatca_iga_model": "Model 2",
       "tax_system": "Territorial",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 73
     },
     {
       "slug": "north-macedonia",
@@ -6958,7 +6958,7 @@
       "tax_system": "Worldwide",
       "top_pit_pct": null,
       "fbar_8938_flag": true,
-      "investor_access_rank": 74
+      "investor_access_rank": 75
     },
     {
       "slug": "thailand",

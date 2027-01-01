@@ -38,7 +38,7 @@ england,England,GB,GBR,GBR-ENG,Europe,https://pastcustoms.com/expat/england,,fal
 estonia,Estonia,EE,EST,EST,Europe,https://pastcustoms.com/expat/estonia,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
 fiji,Fiji,FJ,FJI,FJI,Oceania,https://pastcustoms.com/expat/fiji,11,true,Permit to Reside on Assured Income,1063,2170,2.04,1107.0,3.16,true,Yes,published_income_floor,3,8,2026-12-20
 finland,Finland,FI,FIN,FIN,Europe,https://pastcustoms.com/expat/finland,,false,None,,2170,,,,,No Visa Track,no_passive_route,4,9,2026-12-20
-france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,19,true,"VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",1524,2170,1.42,646.0,2.2,true,Yes,published_income_floor,5,10,2026-12-20
+france,France,FR,FRA,FRA,Europe,https://pastcustoms.com/expat/france,19,true,"VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",1605,2170,1.35,565.0,2.09,true,Yes,published_income_floor,5,10,2026-12-20
 georgia,Georgia,GE,GEO,GEO,Europe,https://pastcustoms.com/expat/georgia,,true,Short-Term Property Residence Permit,,2170,,,,,Case-by-Case,no_published_income_floor,10,7,2026-12-20
 germany,Germany,DE,DEU,DEU,Europe,https://pastcustoms.com/expat/germany,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,9,2026-12-20
 ghana,Ghana,GH,GHA,GHA,Africa,https://pastcustoms.com/expat/ghana,,false,None,,2170,,,,,No Visa Track,no_passive_route,5,8,2026-12-20

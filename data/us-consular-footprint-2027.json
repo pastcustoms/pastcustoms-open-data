@@ -56,7 +56,7 @@
         "sub": "Avoid mandatory US embassy visa trip"
       },
       {
-        "value": "100 / 113",
+        "value": "99 / 113",
         "label": "Hague Apostille Members",
         "sub": "No embassy legalization chain required"
       },
@@ -309,7 +309,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "andorra",
@@ -348,7 +348,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -359,7 +359,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.and.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -404,7 +404,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-24",
+          "year": "2026-12-01",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -413,15 +413,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 91.67,
-      "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dza.html",
+      "consular_access_score": 100.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 4,
-      "consular_access_rank": 26
+      "consular_access_rank": 1
     },
     {
       "slug": "argentina",
@@ -543,7 +543,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "aruba",
@@ -582,7 +582,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -593,7 +593,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.abw.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -638,7 +638,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-20",
+          "year": "2026-08-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -649,7 +649,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aut.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aus.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -704,7 +704,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -715,7 +715,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aut.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -760,7 +760,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -769,15 +769,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 87.5,
-      "state_dept_advisory_level": null,
-      "state_dept_advisory_url": null,
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhs.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 48
+      "consular_access_rank": 27
     },
     {
       "slug": "bahrain",
@@ -816,7 +816,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-11",
+          "year": "2026-10-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -825,15 +825,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 91.67,
-      "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blz.html",
+      "consular_access_score": 83.33,
+      "state_dept_advisory_level": 3,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 10,
-      "consular_access_rank": 26
+      "consular_access_rank": 56
     },
     {
       "slug": "barbados",
@@ -889,7 +889,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "belgium",
@@ -989,7 +989,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1000,13 +1000,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blz.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 1,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "bermuda",
@@ -1045,7 +1045,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-07",
+          "year": "2026-11-30",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1054,15 +1054,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 75.0,
-      "state_dept_advisory_level": 4,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mmr.html",
+      "consular_access_score": 100.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 59
+      "consular_access_rank": 1
     },
     {
       "slug": "bolivia",
@@ -1106,7 +1106,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-28",
+          "year": "2026-08-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1115,15 +1115,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 75.0,
-      "state_dept_advisory_level": 4,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bol.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 2,
-      "consular_access_rank": 59
+      "consular_access_rank": 27
     },
     {
       "slug": "bosnia-and-herzegovina",
@@ -1162,7 +1162,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-10-22",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1171,15 +1171,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 83.33,
-      "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bih.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 51
+      "consular_access_rank": 27
     },
     {
       "slug": "brazil",
@@ -1284,7 +1284,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-07-29",
+          "year": "2025-10-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1293,15 +1293,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 65.67,
-      "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgd.html",
+      "consular_access_score": 74.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 85
+      "consular_access_rank": 63
     },
     {
       "slug": "cambodia",
@@ -1340,7 +1340,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-09-14",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1349,15 +1349,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 73.75,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "consular_access_score": 65.42,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.khm.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
       "years_to_permanent_residency": null,
-      "consular_access_rank": 82
+      "consular_access_rank": 99
     },
     {
       "slug": "canada",
@@ -1508,7 +1508,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-20",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1519,7 +1519,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cym.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -1574,7 +1574,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-18",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1585,13 +1585,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chl.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 2,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "colombia",
@@ -1657,7 +1657,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "costa-rica",
@@ -1701,7 +1701,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-04-01",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1712,13 +1712,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cri.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "croatia",
@@ -1813,7 +1813,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1822,15 +1822,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 87.5,
-      "state_dept_advisory_level": null,
-      "state_dept_advisory_url": null,
+      "consular_access_score": 100.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cuw.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 48
+      "consular_access_rank": 1
     },
     {
       "slug": "cyprus",
@@ -1935,7 +1935,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-01-07",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -1946,7 +1946,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cze.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -2001,7 +2001,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-11-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2012,7 +2012,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 65.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dnk.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -2057,7 +2057,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2068,7 +2068,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dma.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -2123,7 +2123,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-19",
+          "year": "2025-06-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2132,15 +2132,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 100.0,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dma.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dom.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 1
+      "consular_access_rank": 27
     },
     {
       "slug": "ecuador",
@@ -2206,7 +2206,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 2,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "egypt",
@@ -2262,7 +2262,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 100
+      "consular_access_rank": 99
     },
     {
       "slug": "el-salvador",
@@ -2301,7 +2301,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-24",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2312,7 +2312,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.slv.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -2367,7 +2367,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2378,7 +2378,7 @@
       "uk_national_proxy": true,
       "consular_access_score": 65.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gab.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -2428,7 +2428,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-30",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2439,7 +2439,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.est.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -2667,7 +2667,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-03-12",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2678,7 +2678,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.geo.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -2728,7 +2728,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-05-12",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2739,13 +2739,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "ghana",
@@ -2896,7 +2896,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-01-04",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -2907,13 +2907,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.grd.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 2,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "guatemala",
@@ -2979,7 +2979,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 2,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "honduras",
@@ -3023,7 +3023,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-24",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3034,13 +3034,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 83.33,
       "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hnd.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "hong-kong",
@@ -3196,7 +3196,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-08-25",
+          "year": "2026-05-04",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3205,15 +3205,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 57.33,
-      "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.xwb.html",
+      "consular_access_score": 74.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isl.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 4,
-      "consular_access_rank": 103
+      "consular_access_rank": 63
     },
     {
       "slug": "india",
@@ -3325,7 +3325,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "ireland",
@@ -3369,7 +3369,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-19",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3380,7 +3380,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irl.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -3425,7 +3425,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-10-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3436,13 +3436,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 57.33,
       "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 103
+      "consular_access_rank": 104
     },
     {
       "slug": "italy",
@@ -3564,7 +3564,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "japan",
@@ -3603,7 +3603,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-11-29",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3614,7 +3614,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -3676,7 +3676,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 107
+      "consular_access_rank": 106
     },
     {
       "slug": "kenya",
@@ -3732,7 +3732,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 7,
-      "consular_access_rank": 107
+      "consular_access_rank": 106
     },
     {
       "slug": "laos",
@@ -3832,7 +3832,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-03-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3843,7 +3843,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lva.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -3893,7 +3893,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-16",
+          "year": "2026-04-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -3902,15 +3902,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 65.67,
-      "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lso.html",
+      "consular_access_score": 74.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ltu.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 85
+      "consular_access_rank": 63
     },
     {
       "slug": "luxembourg",
@@ -4022,7 +4022,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 82
+      "consular_access_rank": 83
     },
     {
       "slug": "malta",
@@ -4122,7 +4122,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-12-10",
+          "year": "2025-12-07",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4131,15 +4131,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 83.33,
-      "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mus.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 51
+      "consular_access_rank": 27
     },
     {
       "slug": "mexico",
@@ -4239,7 +4239,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-09-03",
+          "year": "2026",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4248,9 +4248,9 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 57.33,
-      "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mac.html",
+      "consular_access_score": 61.5,
+      "state_dept_advisory_level": null,
+      "state_dept_advisory_url": null,
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -4295,7 +4295,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-28",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4306,7 +4306,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mng.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -4351,7 +4351,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4362,7 +4362,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mne.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -4407,7 +4407,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-04",
+          "year": "2026-09-03",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4418,13 +4418,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdg.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mar.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 4,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "namibia",
@@ -4463,7 +4463,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-05-14",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4474,13 +4474,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nam.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "nepal",
@@ -4536,7 +4536,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": null,
-      "consular_access_rank": 100
+      "consular_access_rank": 99
     },
     {
       "slug": "netherlands",
@@ -4602,7 +4602,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Not applicable: no FBI certificate required for the standard long-stay route",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "new-zealand",
@@ -4697,7 +4697,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-11",
+          "year": "2026-05-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4708,13 +4708,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 83.33,
       "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nga.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nic.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "north-macedonia",
@@ -4809,7 +4809,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4820,7 +4820,7 @@
       "uk_national_proxy": true,
       "consular_access_score": 65.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gab.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -4926,7 +4926,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-12-10",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -4937,13 +4937,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 83.33,
       "state_dept_advisory_level": 3,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": null,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "panama",
@@ -5001,15 +5001,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 100.0,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pry.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pan.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 1
+      "consular_access_rank": 27
     },
     {
       "slug": "paraguay",
@@ -5053,7 +5053,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-18",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5064,7 +5064,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pry.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -5136,7 +5136,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "philippines",
@@ -5175,7 +5175,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-08-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5186,13 +5186,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.phl.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "poland",
@@ -5302,7 +5302,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-12-22",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5313,7 +5313,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prt.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -5487,7 +5487,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 51
+      "consular_access_rank": 56
     },
     {
       "slug": "saint-kitts-and-nevis",
@@ -5526,7 +5526,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-04-28",
+          "year": "2026-07-06",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5535,15 +5535,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 75.0,
-      "state_dept_advisory_level": 4,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prk.html",
+      "consular_access_score": 100.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kna.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 59
+      "consular_access_rank": 1
     },
     {
       "slug": "saint-lucia",
@@ -5582,7 +5582,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-09",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5593,13 +5593,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lca.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "saudi-arabia",
@@ -5655,7 +5655,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 103
+      "consular_access_rank": 104
     },
     {
       "slug": "scotland",
@@ -5694,7 +5694,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5705,7 +5705,7 @@
       "uk_national_proxy": true,
       "consular_access_score": 65.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gab.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -5750,7 +5750,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-28",
+          "year": "2026-08-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5759,15 +5759,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 75.0,
-      "state_dept_advisory_level": 4,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rus.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 59
+      "consular_access_rank": 27
     },
     {
       "slug": "singapore",
@@ -5806,7 +5806,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-11-30",
+          "year": "2026-03-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5817,7 +5817,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sen.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sgp.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -5862,7 +5862,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-02-11",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5873,7 +5873,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.svk.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -5974,7 +5974,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2023-07-30",
+          "year": "2025-05-26",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -5983,15 +5983,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 74.0,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zmb.html",
+      "consular_access_score": 65.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zaf.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 63
+      "consular_access_rank": 85
     },
     {
       "slug": "south-korea",
@@ -6030,7 +6030,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2024-12-01",
+          "year": "2025-05-27",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6041,7 +6041,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 74.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kir.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kor.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
@@ -6096,7 +6096,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-06-24",
+          "year": "2026-07-31",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6105,15 +6105,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 100.0,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.slv.html",
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.esp.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 1
+      "consular_access_rank": 27
     },
     {
       "slug": "sri-lanka",
@@ -6152,7 +6152,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2025-10-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6163,7 +6163,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 39.42,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": false,
@@ -6213,7 +6213,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2025-12-08",
+          "year": "2026-05-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6222,15 +6222,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 74.0,
-      "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syc.html",
+      "consular_access_score": 65.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 4,
-      "consular_access_rank": 63
+      "consular_access_rank": 85
     },
     {
       "slug": "switzerland",
@@ -6279,7 +6279,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-10-18",
+          "year": "2026-08-13",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6288,15 +6288,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 65.67,
-      "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html",
+      "consular_access_score": 74.0,
+      "state_dept_advisory_level": 1,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.che.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 85
+      "consular_access_rank": 63
     },
     {
       "slug": "taiwan",
@@ -6352,7 +6352,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 82
+      "consular_access_rank": 83
     },
     {
       "slug": "tanzania",
@@ -6408,7 +6408,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 100
+      "consular_access_rank": 99
     },
     {
       "slug": "thailand",
@@ -6456,15 +6456,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 74.0,
+      "consular_access_score": 47.75,
       "state_dept_advisory_level": 1,
       "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
-      "hague_apostille_member": true,
+      "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 3,
-      "consular_access_rank": 63
+      "consular_access_rank": 109
     },
     {
       "slug": "trinidad-and-tobago",
@@ -6503,7 +6503,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-05-20",
+          "year": "2026-12-17",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6514,13 +6514,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tls.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 5,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "turkey",
@@ -6559,7 +6559,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6570,13 +6570,13 @@
       "uk_national_proxy": false,
       "consular_access_score": 91.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tur.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 8,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "turks-and-caicos",
@@ -6615,7 +6615,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-07-06",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6624,15 +6624,15 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "consular_access_score": 87.5,
-      "state_dept_advisory_level": null,
-      "state_dept_advisory_url": null,
+      "consular_access_score": 91.67,
+      "state_dept_advisory_level": 2,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tca.html",
       "consular_filing_required": "In-Country Allowed",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 48
+      "consular_access_rank": 27
     },
     {
       "slug": "united-arab-emirates",
@@ -6688,7 +6688,7 @@
       "hague_apostille_member": false,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 10,
-      "consular_access_rank": 107
+      "consular_access_rank": 106
     },
     {
       "slug": "uruguay",
@@ -6754,7 +6754,7 @@
       "hague_apostille_member": true,
       "fbi_federal_apostille_required": "Yes: FBI Identity History Summary is a federal document and needs a U.S. Department of State apostille (not a state apostille)",
       "years_to_permanent_residency": 0,
-      "consular_access_rank": 26
+      "consular_access_rank": 27
     },
     {
       "slug": "vietnam",
@@ -6793,7 +6793,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026",
+          "year": "2026-06-23",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6804,7 +6804,7 @@
       "uk_national_proxy": false,
       "consular_access_score": 100.0,
       "state_dept_advisory_level": 1,
-      "state_dept_advisory_url": null,
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vnm.html",
       "consular_filing_required": "Both",
       "in_country_filing_allowed": true,
       "hague_apostille_member": true,
@@ -6849,7 +6849,7 @@
         {
           "source": "US Department of State",
           "indicator": "TravelAdvisories",
-          "year": "2026-03-29",
+          "year": "2026-09-08",
           "license": "US Public Domain",
           "url": "https://cadataapi.state.gov/api/TravelAdvisories"
         }
@@ -6860,7 +6860,7 @@
       "uk_national_proxy": true,
       "consular_access_score": 65.67,
       "state_dept_advisory_level": 2,
-      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gab.html",
+      "state_dept_advisory_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
       "consular_filing_required": "Consular Required",
       "in_country_filing_allowed": false,
       "hague_apostille_member": true,

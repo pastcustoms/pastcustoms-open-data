@@ -3,7 +3,7 @@ albania,Albania,AL,ALB,ALB,Europe,https://pastcustoms.com/expat/albania,93,1.7,1
 andorra,Andorra,AD,AND,AND,Europe,https://pastcustoms.com/expat/andorra,8,59.1,16.56,0.88,78.17,446,Yes,false,false,country,false,11,2026-12-20
 antigua-and-barbuda,Antigua and Barbuda,AG,ATG,ATG,Central America & Caribbean,https://pastcustoms.com/expat/antigua-and-barbuda,15,32.5,12.34,0.98,40.02,314,Yes,false,false,country,false,11,2026-12-20
 argentina,Argentina,AR,ARG,ARG,South America,https://pastcustoms.com/expat/argentina,71,4.3,12.63,0.13,9.49,1149,Yes,false,false,country,false,11,2026-12-20
-armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,31,9.2,14.44,5.37,22.44,1262,Yes,true,false,country,false,11,2026-12-20
+armenia,Armenia,AM,ARM,ARM,Europe,https://pastcustoms.com/expat/armenia,31,9.2,14.44,5.37,22.44,1262,No,true,false,country,false,11,2026-12-20
 aruba,Aruba,AW,ABW,ABW,Central America & Caribbean,https://pastcustoms.com/expat/aruba,7,68.0,17.76,1.07,80.47,236,Yes,false,false,country,false,11,2026-12-20
 australia,Australia,AU,AUS,AUS,Oceania,https://pastcustoms.com/expat/australia,16,30.4,18.09,0.11,32.2,2,Yes,true,true,country,false,11,2026-12-20
 austria,Austria,AT,AUT,AUT,Europe,https://pastcustoms.com/expat/austria,21,25.5,21.09,0.66,30.07,207,Yes,true,true,country,false,11,2026-12-20
@@ -70,7 +70,7 @@ monaco,Monaco,MC,MCO,MCO,Europe,https://pastcustoms.com/expat/monaco,,70.2,36.01
 mongolia,Mongolia,MN,MNG,MNG,Asia,https://pastcustoms.com/expat/mongolia,98,0.6,5.43,2.2,1.8,1443,Yes,false,false,country,false,11,2026-12-20
 montenegro,Montenegro,ME,MNE,MNE,Europe,https://pastcustoms.com/expat/montenegro,22,14.4,18.29,9.6,29.09,1060,Yes,false,false,country,false,11,2026-12-20
 morocco,Morocco,MA,MAR,MAR,Africa,https://pastcustoms.com/expat/morocco,109,0.3,8.45,7.42,0.71,1230,Yes,true,false,country,false,11,2026-12-20
-namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,76,3.8,3.79,0.86,9.2,1255,Yes,false,false,country,false,11,2026-12-20
+namibia,Namibia,NA,NAM,NAM,Africa,https://pastcustoms.com/expat/namibia,76,3.8,3.79,0.86,9.2,1255,No,false,false,country,false,11,2026-12-20
 nepal,Nepal,NP,NPL,NPL,Asia,https://pastcustoms.com/expat/nepal,85,1.6,6.62,32.31,5.59,1554,Yes,false,false,country,false,11,2026-12-20
 netherlands,Netherlands,NL,NLD,NLD,Europe,https://pastcustoms.com/expat/netherlands,47,16.2,20.87,0.39,18.69,164,Yes,true,true,country,false,11,2026-12-20
 new-zealand,New Zealand,NZ,NZL,NZL,Oceania,https://pastcustoms.com/expat/new-zealand,18,28.2,17.61,0.16,31.72,131,Yes,true,false,country,false,11,2026-12-20
@@ -78,7 +78,7 @@ nicaragua,Nicaragua,NI,NIC,NIC,Central America & Caribbean,https://pastcustoms.c
 north-macedonia,North Macedonia,MK,MKD,MKD,Europe,https://pastcustoms.com/expat/north-macedonia,41,8.3,18.52,9.93,20.24,1277,Yes,false,false,country,false,11,2026-12-20
 northern-ireland,Northern Ireland,GB,GBR,GBR-NIR,Europe,https://pastcustoms.com/expat/northern-ireland,48,17.1,19.7,0.13,18.51,50,Yes,true,true,sovereign (UK-wide),true,11,2026-12-20
 norway,Norway,NO,NOR,NOR,Europe,https://pastcustoms.com/expat/norway,45,18.2,19.08,0.19,18.92,-63,Yes,true,true,country,false,11,2026-12-20
-oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,5,43.2,2.69,0.04,91.33,1112,Yes,false,false,country,false,11,2026-12-20
+oman,Oman,OM,OMN,OMN,Middle East,https://pastcustoms.com/expat/oman,5,43.2,2.69,0.04,91.33,1112,No,false,false,country,false,11,2026-12-20
 panama,Panama,PA,PAN,PAN,Central America & Caribbean,https://pastcustoms.com/expat/panama,38,10.6,9.66,0.7,21.33,1051,Yes,false,false,country,false,11,2026-12-20
 paraguay,Paraguay,PY,PRY,PRY,South America,https://pastcustoms.com/expat/paraguay,80,2.6,6.72,3.1,6.82,1317,Yes,false,false,country,false,11,2026-12-20
 peru,Peru,PE,PER,PER,South America,https://pastcustoms.com/expat/peru,69,5.4,9.47,1.58,10.0,970,Yes,false,false,country,false,11,2026-12-20
