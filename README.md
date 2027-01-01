@@ -138,7 +138,7 @@ methodology/                 External source manifest (source URLs, fetch status
 
 Bullard, V. (2027). Past Customs Open Data and Research (v2027.4.2) [Data set]. Past Customs: The Professional Expat. https://pastcustoms.com/research
 
-- Version DOI for v2027.4.2: assigned when the new Zenodo version is published. Previous version DOI (v2027.4.1, December 24, 2026): [10.5281/zenodo.25616950](https://doi.org/10.5281/zenodo.25616950) ([Zenodo record](https://zenodo.org/records/25616950))
+- Version DOI for v2027.4.2: [10.5281/zenodo.25868600](https://doi.org/10.5281/zenodo.25868600) ([Zenodo record](https://zenodo.org/records/25868600)). Previous version DOI (v2027.4.1, December 24, 2026): [10.5281/zenodo.25616950](https://doi.org/10.5281/zenodo.25616950) ([Zenodo record](https://zenodo.org/records/25616950))
 - Concept DOI (all versions, resolves to the latest version): [10.5281/zenodo.25455775](https://doi.org/10.5281/zenodo.25455775)
 - Previous version DOI (v2027.4, December 24, 2026): [10.5281/zenodo.25615955](https://doi.org/10.5281/zenodo.25615955)
 - Previous version DOI (v2027.2, December 23, 2026): [10.5281/zenodo.25547388](https://doi.org/10.5281/zenodo.25547388)

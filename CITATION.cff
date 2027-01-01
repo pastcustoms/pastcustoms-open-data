@@ -11,8 +11,8 @@ abstract: "Decision-grade, primary-sourced datasets for Americans moving and liv
 doi: "10.5281/zenodo.25455775"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25616950"
-    description: "Zenodo version DOI for v2027.4.1 (70 datasets, 113 countries). The v2027.4.2 version DOI is assigned when that Zenodo version is published."
+    value: "10.5281/zenodo.25868600"
+    description: "Zenodo version DOI for v2027.4.2 (70 datasets, 113 countries)"
   - type: doi
     value: "10.5281/zenodo.25455775"
     description: "Zenodo concept DOI (all versions)"
