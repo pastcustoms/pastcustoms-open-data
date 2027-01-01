@@ -644,7 +644,7 @@
       "vdem_year": null,
       "civic_freedom_tier": null,
       "internet_users_pct": 92.5,
-      "advisory_level": null,
+      "advisory_level": 2,
       "civic_freedom_rank": null
     },
     {
@@ -1104,7 +1104,7 @@
       "vdem_year": 2025,
       "civic_freedom_tier": "Restricted",
       "internet_users_pct": 68.5,
-      "advisory_level": 1.0,
+      "advisory_level": 2.0,
       "civic_freedom_rank": 97
     },
     {
@@ -1196,7 +1196,7 @@
       "vdem_year": 2025,
       "civic_freedom_tier": "Moderate / Mixed",
       "internet_users_pct": 74.7,
-      "advisory_level": null,
+      "advisory_level": 1,
       "civic_freedom_rank": 42
     },
     {
@@ -1472,7 +1472,7 @@
       "vdem_year": null,
       "civic_freedom_tier": null,
       "internet_users_pct": null,
-      "advisory_level": null,
+      "advisory_level": 1,
       "civic_freedom_rank": null
     },
     {
@@ -5244,7 +5244,7 @@
       "vdem_year": null,
       "civic_freedom_tier": null,
       "internet_users_pct": null,
-      "advisory_level": null,
+      "advisory_level": 2,
       "civic_freedom_rank": null
     },
     {

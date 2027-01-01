@@ -6,7 +6,7 @@
     "group": "External World-Open-Data Pairings (Datasets 41 to 70)",
     "description": "Measures nonstop US gateway air connectivity and total national aviation volume across 113 expat destinations using OpenFlights route topology and ICAO/World Bank passenger data.",
     "headline_press_angle": "How easy it is to fly nonstop between the US and each expat destination in 2027.",
-    "methodology_note": "connectivity_score weights winsorized US gateways with nonstop flights (45%), destination airports with US nonstop service (35%), and ICAO total air passenger volume (20%).",
+    "methodology_note": "connectivity_score weights winsorized US gateways with nonstop flights (45%), destination airports with US nonstop service (35%), and ICAO total air passenger volume (20%). Nonstop route counts come from the OpenFlights routes database, whose route snapshot dates from June 2014; routes launched or ended since then are not reflected.",
     "author": "Vaughn Bullard",
     "publisher": "Past Customs",
     "canonical_url": "https://pastcustoms.com/research/air-connectivity-to-the-us-2027",
@@ -31,7 +31,7 @@
         "license": "CC BY 4.0"
       },
       {
-        "name": "OpenFlights Airports & Routes Database (US nonstop gateway summary)",
+        "name": "OpenFlights Airports & Routes Database (US nonstop gateway summary) (June 2014 route snapshot)",
         "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat",
         "license": "ODbL 1.0"
       },
@@ -77,7 +77,8 @@
         "label": "Open Aviation Data",
         "sub": "World Bank WDI + OpenFlights"
       }
-    ]
+    ],
+    "route_data_snapshot": "OpenFlights routes.dat, June 2014 snapshot"
   },
   "columns": [
     {
@@ -271,7 +272,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -288,7 +289,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 100,
+      "connectivity_rank": 101,
       "connectivity_score": 0.04,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -323,7 +324,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -340,7 +341,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -375,7 +376,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -432,7 +433,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -449,7 +450,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 47,
+      "connectivity_rank": 48,
       "connectivity_score": 14.83,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 5,
@@ -484,7 +485,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -501,7 +502,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 94,
+      "connectivity_rank": 95,
       "connectivity_score": 0.15,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -536,7 +537,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -583,7 +584,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -600,7 +601,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 28,
+      "connectivity_rank": 29,
       "connectivity_score": 25.34,
       "us_nonstop_destinations_count": 3,
       "us_gateways_with_nonstop": 4,
@@ -635,7 +636,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -652,7 +653,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 49,
+      "connectivity_rank": 50,
       "connectivity_score": 14.0,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 3,
@@ -687,7 +688,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -739,7 +740,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -756,7 +757,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 81,
+      "connectivity_rank": 82,
       "connectivity_score": 0.64,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -791,7 +792,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -838,7 +839,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -855,7 +856,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 44,
+      "connectivity_rank": 45,
       "connectivity_score": 15.56,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 6,
@@ -895,7 +896,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -912,7 +913,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 41,
+      "connectivity_rank": 42,
       "connectivity_score": 16.19,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 7,
@@ -947,7 +948,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -964,7 +965,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 36,
+      "connectivity_rank": 37,
       "connectivity_score": 17.88,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 6,
@@ -999,7 +1000,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1051,7 +1052,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1068,7 +1069,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1103,7 +1104,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1150,7 +1151,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1167,7 +1168,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 97,
+      "connectivity_rank": 98,
       "connectivity_score": 0.08,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1207,7 +1208,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1224,7 +1225,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 99,
+      "connectivity_rank": 100,
       "connectivity_score": 0.07,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1254,7 +1255,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1306,7 +1307,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1323,7 +1324,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 77,
+      "connectivity_rank": 78,
       "connectivity_score": 5.31,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -1358,7 +1359,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1410,7 +1411,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1467,7 +1468,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1519,7 +1520,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1566,7 +1567,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1583,7 +1584,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 91,
+      "connectivity_rank": 92,
       "connectivity_score": 0.19,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1618,7 +1619,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1635,10 +1636,10 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
-      "connectivity_score": 0.0,
-      "us_nonstop_destinations_count": 0,
-      "us_gateways_with_nonstop": 0,
+      "connectivity_rank": 59,
+      "connectivity_score": 8.87,
+      "us_nonstop_destinations_count": 1,
+      "us_gateways_with_nonstop": 2,
       "annual_air_passengers_total": null,
       "lowest_monthly_income_usd": null,
       "price_level_index_us_100": 78.7
@@ -1665,7 +1666,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1682,7 +1683,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 97,
+      "connectivity_rank": 98,
       "connectivity_score": 0.08,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1717,7 +1718,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1734,7 +1735,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 89,
+      "connectivity_rank": 90,
       "connectivity_score": 0.24,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1764,7 +1765,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1781,7 +1782,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 31,
+      "connectivity_rank": 32,
       "connectivity_score": 20.12,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 7,
@@ -1816,7 +1817,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1833,7 +1834,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -1873,7 +1874,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1925,7 +1926,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1942,7 +1943,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 48,
+      "connectivity_rank": 49,
       "connectivity_score": 14.71,
       "us_nonstop_destinations_count": 2,
       "us_gateways_with_nonstop": 4,
@@ -1977,7 +1978,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -1994,7 +1995,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 66,
+      "connectivity_rank": 67,
       "connectivity_score": 7.15,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -2029,7 +2030,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2046,7 +2047,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 27,
+      "connectivity_rank": 28,
       "connectivity_score": 25.46,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 12,
@@ -2081,7 +2082,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2133,7 +2134,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2150,7 +2151,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -2185,7 +2186,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2202,7 +2203,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 65,
+      "connectivity_rank": 66,
       "connectivity_score": 7.34,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 2,
@@ -2237,7 +2238,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2254,7 +2255,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 69,
+      "connectivity_rank": 70,
       "connectivity_score": 6.5,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -2294,7 +2295,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2316,7 +2317,7 @@
       "us_nonstop_destinations_count": 3,
       "us_gateways_with_nonstop": 19,
       "annual_air_passengers_total": 64644716.0,
-      "lowest_monthly_income_usd": 1524,
+      "lowest_monthly_income_usd": 1605,
       "price_level_index_us_100": 82.8
     },
     {
@@ -2341,7 +2342,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2358,7 +2359,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 100,
+      "connectivity_rank": 101,
       "connectivity_score": 0.04,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -2393,7 +2394,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2445,7 +2446,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2462,7 +2463,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 75,
+      "connectivity_rank": 76,
       "connectivity_score": 5.35,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -2492,7 +2493,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2509,7 +2510,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 64,
+      "connectivity_rank": 65,
       "connectivity_score": 7.42,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -2544,7 +2545,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2596,7 +2597,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2613,7 +2614,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 34,
+      "connectivity_rank": 35,
       "connectivity_score": 19.72,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 9,
@@ -2648,7 +2649,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2665,7 +2666,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 29,
+      "connectivity_rank": 30,
       "connectivity_score": 23.15,
       "us_nonstop_destinations_count": 3,
       "us_gateways_with_nonstop": 7,
@@ -2700,7 +2701,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2717,7 +2718,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 46,
+      "connectivity_rank": 47,
       "connectivity_score": 15.35,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 5,
@@ -2752,7 +2753,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2769,7 +2770,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 71,
+      "connectivity_rank": 72,
       "connectivity_score": 6.16,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -2804,7 +2805,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2821,7 +2822,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 39,
+      "connectivity_rank": 40,
       "connectivity_score": 16.58,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 7,
@@ -2861,7 +2862,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2908,7 +2909,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -2960,7 +2961,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3012,7 +3013,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3069,7 +3070,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3121,7 +3122,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3168,7 +3169,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3220,7 +3221,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3237,7 +3238,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 63,
+      "connectivity_rank": 64,
       "connectivity_score": 7.51,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 2,
@@ -3272,7 +3273,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3289,7 +3290,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 82,
+      "connectivity_rank": 83,
       "connectivity_score": 0.57,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3324,7 +3325,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3341,7 +3342,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 95,
+      "connectivity_rank": 96,
       "connectivity_score": 0.09,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3376,7 +3377,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3393,7 +3394,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 73,
+      "connectivity_rank": 74,
       "connectivity_score": 5.8,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -3423,7 +3424,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3440,7 +3441,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3470,7 +3471,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3487,7 +3488,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 87,
+      "connectivity_rank": 88,
       "connectivity_score": 0.27,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3522,7 +3523,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3539,7 +3540,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 79,
+      "connectivity_rank": 80,
       "connectivity_score": 5.18,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3579,7 +3580,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3596,7 +3597,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 88,
+      "connectivity_rank": 89,
       "connectivity_score": 0.26,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3631,7 +3632,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3648,7 +3649,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 92,
+      "connectivity_rank": 93,
       "connectivity_score": 0.17,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3683,7 +3684,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3735,7 +3736,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3752,7 +3753,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3787,7 +3788,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3804,7 +3805,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 95,
+      "connectivity_rank": 96,
       "connectivity_score": 0.09,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3834,7 +3835,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3851,7 +3852,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 100,
+      "connectivity_rank": 101,
       "connectivity_score": 0.04,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3886,7 +3887,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3903,7 +3904,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 70,
+      "connectivity_rank": 71,
       "connectivity_score": 6.34,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -3938,7 +3939,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -3955,7 +3956,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 103,
+      "connectivity_rank": 104,
       "connectivity_score": 0.01,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -3990,7 +3991,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4007,7 +4008,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 83,
+      "connectivity_rank": 84,
       "connectivity_score": 0.48,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -4037,7 +4038,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4084,7 +4085,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4136,7 +4137,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4188,7 +4189,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4205,7 +4206,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -4235,7 +4236,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4287,7 +4288,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4304,7 +4305,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 45,
+      "connectivity_rank": 46,
       "connectivity_score": 15.5,
       "us_nonstop_destinations_count": 2,
       "us_gateways_with_nonstop": 3,
@@ -4339,7 +4340,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4356,7 +4357,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 80,
+      "connectivity_rank": 81,
       "connectivity_score": 0.96,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -4396,7 +4397,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4448,7 +4449,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4465,7 +4466,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 75,
+      "connectivity_rank": 76,
       "connectivity_score": 5.35,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -4505,7 +4506,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4522,7 +4523,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 32,
+      "connectivity_rank": 33,
       "connectivity_score": 19.86,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 8,
@@ -4552,7 +4553,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4604,7 +4605,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4621,7 +4622,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 62,
+      "connectivity_rank": 63,
       "connectivity_score": 8.07,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 2,
@@ -4656,7 +4657,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4673,7 +4674,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 33,
+      "connectivity_rank": 34,
       "connectivity_score": 19.73,
       "us_nonstop_destinations_count": 3,
       "us_gateways_with_nonstop": 4,
@@ -4708,7 +4709,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4725,7 +4726,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 38,
+      "connectivity_rank": 39,
       "connectivity_score": 16.68,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 5,
@@ -4755,7 +4756,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4772,7 +4773,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 86,
+      "connectivity_rank": 87,
       "connectivity_score": 0.31,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -4807,7 +4808,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4824,7 +4825,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 92,
+      "connectivity_rank": 93,
       "connectivity_score": 0.17,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -4859,7 +4860,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4876,7 +4877,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 67,
+      "connectivity_rank": 68,
       "connectivity_score": 6.62,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -4911,7 +4912,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4928,7 +4929,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 42,
+      "connectivity_rank": 43,
       "connectivity_score": 15.62,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 5,
@@ -4963,7 +4964,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -4980,7 +4981,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 37,
+      "connectivity_rank": 38,
       "connectivity_score": 17.72,
       "us_nonstop_destinations_count": 2,
       "us_gateways_with_nonstop": 3,
@@ -5010,7 +5011,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5062,7 +5063,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5079,7 +5080,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 84,
+      "connectivity_rank": 85,
       "connectivity_score": 0.43,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5109,7 +5110,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5126,7 +5127,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 78,
+      "connectivity_rank": 79,
       "connectivity_score": 5.27,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5156,7 +5157,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5173,7 +5174,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5203,7 +5204,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5220,7 +5221,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 104,
+      "connectivity_rank": 105,
       "connectivity_score": 0.0,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5255,7 +5256,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5272,7 +5273,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 61,
+      "connectivity_rank": 62,
       "connectivity_score": 8.81,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 2,
@@ -5302,7 +5303,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5359,7 +5360,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5411,7 +5412,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5428,7 +5429,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 84,
+      "connectivity_rank": 85,
       "connectivity_score": 0.43,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5458,7 +5459,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5475,7 +5476,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 40,
+      "connectivity_rank": 41,
       "connectivity_score": 16.47,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 6,
@@ -5510,7 +5511,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5557,7 +5558,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5574,7 +5575,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 42,
+      "connectivity_rank": 43,
       "connectivity_score": 15.62,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 5,
@@ -5609,7 +5610,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5626,7 +5627,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 90,
+      "connectivity_rank": 91,
       "connectivity_score": 0.21,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5661,7 +5662,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5678,7 +5679,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 74,
+      "connectivity_rank": 75,
       "connectivity_score": 5.76,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -5713,7 +5714,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5730,7 +5731,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 35,
+      "connectivity_rank": 36,
       "connectivity_score": 18.02,
       "us_nonstop_destinations_count": 2,
       "us_gateways_with_nonstop": 6,
@@ -5765,7 +5766,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5782,10 +5783,10 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 50,
-      "connectivity_score": 13.96,
-      "us_nonstop_destinations_count": 0,
-      "us_gateways_with_nonstop": 0,
+      "connectivity_rank": 27,
+      "connectivity_score": 26.46,
+      "us_nonstop_destinations_count": 1,
+      "us_gateways_with_nonstop": 5,
       "annual_air_passengers_total": 125940241.0,
       "lowest_monthly_income_usd": 3000,
       "price_level_index_us_100": 45.0
@@ -5817,7 +5818,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5834,7 +5835,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 30,
+      "connectivity_rank": 31,
       "connectivity_score": 22.37,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 8,
@@ -5864,7 +5865,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5921,7 +5922,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5938,7 +5939,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 67,
+      "connectivity_rank": 68,
       "connectivity_score": 6.62,
       "us_nonstop_destinations_count": 1,
       "us_gateways_with_nonstop": 1,
@@ -5968,7 +5969,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },
@@ -5985,7 +5986,7 @@
       "oldest_verified_date": "2026-12-20",
       "external_geo_level": "country",
       "uk_national_proxy": false,
-      "connectivity_rank": 72,
+      "connectivity_rank": 73,
       "connectivity_score": 6.11,
       "us_nonstop_destinations_count": 0,
       "us_gateways_with_nonstop": 0,
@@ -6015,7 +6016,7 @@
         {
           "source": "OpenFlights",
           "indicator": "us_nonstop_routes",
-          "year": "2026",
+          "year": "2014",
           "license": "ODbL 1.0 (derived summary)",
           "url": "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
         },

@@ -3345,7 +3345,7 @@
       "local_tax_id_required": "No",
       "local_tax_id_name": "Numero Fiscal (SPI - assigned after first tax filing)",
       "registration_deadline_days": 90,
-      "lowest_monthly_income_usd": 1524,
+      "lowest_monthly_income_usd": 1605,
       "fastest_onboarding_rank": 29
     },
     {

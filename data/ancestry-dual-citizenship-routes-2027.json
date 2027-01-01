@@ -268,7 +268,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (Albanian origin / descent up to 3rd degree with proof).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "andorra",
@@ -428,7 +428,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (1st generation; Ley 346 Art. 1 option for children born abroad to native-born Argentine parent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "armenia",
@@ -838,7 +838,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (1st generation; registration before age 5 for children born abroad to Belgian parent born abroad).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "belize",
@@ -998,7 +998,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (born abroad to Bolivian mother or father, Constitution Art. 141).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "bosnia-and-herzegovina",
@@ -1108,7 +1108,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (Constitution Art. 12(I)(c); registration at consulate or residence in Brazil).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "bulgaria",
@@ -1478,7 +1478,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (Constitution Art. 96; born abroad to Colombian mother or father).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "costa-rica",
@@ -1533,7 +1533,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (Constitution Art. 13; must register before age 25).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "croatia",
@@ -1683,7 +1683,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (1st generation born abroad to a Cypriot citizen parent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "czech-republic",
@@ -1913,7 +1913,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (Constitution Art. 18; born abroad to Dominican mother or father).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "ecuador",
@@ -2023,7 +2023,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": false,
       "citizenship_by_descent_notes": "Egyptian mother or father (birth or descent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "el-salvador",
@@ -2073,7 +2073,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Salvadoran parent (birth or descent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "england",
@@ -2928,7 +2928,7 @@
       "descent_document_burden": 1,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "OCI available for Indian origin up to great-grandparents or spouses (2+ yrs marriage); full citizenship requires renunciation.",
-      "ancestry_route_rank": 58
+      "ancestry_route_rank": 57
     },
     {
       "slug": "indonesia",
@@ -3083,7 +3083,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Law of Return covers Jewish persons, children, grandchildren, and spouses.",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "italy",
@@ -3343,7 +3343,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": false,
       "citizenship_by_descent_notes": "Kenyan mother or father (birth or descent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "laos",
@@ -3963,7 +3963,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Moroccan mother or father (birth or descent).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "namibia",
@@ -4223,7 +4223,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Nicaraguan citizen parent (jus sanguinis).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "north-macedonia",
@@ -4603,7 +4603,7 @@
       "descent_document_burden": 2,
       "hague_apostille_member": true,
       "citizenship_by_descent_notes": "Parent (born abroad to Peruvian parent; registered while minor or declared as adult).",
-      "ancestry_route_rank": 59
+      "ancestry_route_rank": 58
     },
     {
       "slug": "philippines",
@@ -5787,13 +5787,13 @@
       ],
       "receipts_count": 6,
       "oldest_verified_date": "2026-12-20",
-      "ancestry_route_score": 68.33,
+      "ancestry_route_score": 61.67,
       "descent_class": "limited",
       "dual_allowed_class": "yes",
-      "descent_document_burden": 1,
-      "hague_apostille_member": true,
+      "descent_document_burden": 2,
+      "hague_apostille_member": false,
       "citizenship_by_descent_notes": "Parent (1st generation born anywhere to a Thai citizen mother or father).",
-      "ancestry_route_rank": 29
+      "ancestry_route_rank": 58
     },
     {
       "slug": "trinidad-and-tobago",

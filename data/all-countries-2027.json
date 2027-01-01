@@ -78,7 +78,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Albanian Residence Card + Personal ID / Tax ID (NIPT for businesses)",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "High"
       },
@@ -175,7 +175,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "NIA (Andorran Immigration Number) + Source-of-Funds Dossier",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "30-90 days",
         "investment_brokerage_friction": "High"
       },
@@ -273,7 +273,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Passport + NDR or residency letter + local address + 2 references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "14-30 days",
         "investment_brokerage_friction": "High"
       },
@@ -562,7 +562,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + DIMAS permit + Censo registration + income proof + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-21 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -851,7 +851,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "BEATS / Annual / Permanent Residency Permit + utility bill + bank reference + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "10-21 days",
         "investment_brokerage_friction": "High"
       },
@@ -948,7 +948,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Bahrain CPR ID card + employment/CR letter or Golden Residency + lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "Low"
       },
@@ -1046,7 +1046,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Welcome Stamp / Work Permit / SERP letter + local address + 2 references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "14-28 days",
         "investment_brokerage_friction": "High"
       },
@@ -1337,7 +1337,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Work Permit / Work from Bermuda Certificate / EIRC + local lease + US bank reference + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "21-42 days",
         "investment_brokerage_friction": "High"
       },
@@ -1531,7 +1531,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + SPS residence permit (or d.o.o. docs) + JIB/ID + bijeli karton + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -1818,7 +1818,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "6- or 12-month Extension of Stay (EB/ER) + apartment lease + FPCS confirmation",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "1-3 days",
         "investment_brokerage_friction": "Low"
       },
@@ -2010,7 +2010,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Cape Verde NIF + proof of address + income proof + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "Low"
       },
@@ -2105,7 +2105,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Work Permit / GCCP / Residency Certificate + employer/income proof + notarized bank reference + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "14-28 days",
         "investment_brokerage_friction": "High"
       },
@@ -2588,7 +2588,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Sedula (Kranshi) + CRIB tax number + 6 months US bank statements + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "10-28 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -2974,7 +2974,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + WIN visa or residence permit + utility bill + 2 references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-14 days",
         "investment_brokerage_friction": "Low"
       },
@@ -3263,7 +3263,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + valid 6+ month Residency Card + notarized lease + proof of income + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "14-30 days",
         "investment_brokerage_friction": "High"
       },
@@ -3361,7 +3361,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Carnet de Residencia + NIT tax ID + US passport + local utility bill + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -3650,7 +3650,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Fiji Immigration AIP/permit + FRCS TIN + proof of address + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -3795,7 +3795,7 @@
         ]
       },
       "visa": {
-        "lowest_monthly_income_usd": 1524,
+        "lowest_monthly_income_usd": 1605,
         "digital_nomad": {
           "name": "None",
           "status": "None",
@@ -3804,7 +3804,7 @@
         "retirement_passive": {
           "name": "VLS-TS Visiteur (Long-Stay Visitor Visa, CESEDA Art. L426-20)",
           "status": "Active",
-          "min_monthly_income_usd": 1524
+          "min_monthly_income_usd": 1605
         }
       },
       "social_security": {
@@ -4133,7 +4133,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + GIS Residence Permit + Non-Citizen Ghana Card + GRA TIN + lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-21 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -4327,7 +4327,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + permit/CBI cert + utility proof + 2 bank/professional references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-14 days",
         "investment_brokerage_friction": "Low"
       },
@@ -4810,7 +4810,7 @@
         "non_resident_account_possible": true,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Kennitala (10-digit Icelandic national ID number) required for retail banking",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "High"
       },
@@ -4907,7 +4907,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "FRRO Registration Certificate (or OCI card) + Indian PAN + local address proof",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "High"
       },
@@ -5199,7 +5199,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Teudat Zehut (ID) or B/1 visa sticker + Israeli lease + IRS Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -5395,7 +5395,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Jamaican TRN + passport + proof of address + 2 professional/JP references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "21-42 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -5589,7 +5589,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "MOI Annual Residency Card + lease agreement + proof of income + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-7 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -5686,7 +5686,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Alien Card + KRA PIN + proof of address/lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -5781,7 +5781,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "6- or 12-month Stay Permit + Work Permit Card + employer letter",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-7 days",
         "investment_brokerage_friction": "High"
       },
@@ -6068,7 +6068,7 @@
         "non_resident_account_possible": true,
         "local_tax_id_required": "No",
         "local_tax_id_name": "Luxembourg Matricule (National ID / Social Security number) & Commune Registration",
-        "eu_basic_payment_account_right": false,
+        "eu_basic_payment_account_right": true,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "High"
       },
@@ -6360,7 +6360,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + EDB Approval-in-Principle/permit + proof of address + bank reference + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "Easy"
       },
@@ -6552,7 +6552,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Monaco Bank Compliance Package + Proof of Source of Wealth",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "30-90 days",
         "investment_brokerage_friction": "High"
       },
@@ -6647,7 +6647,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Mongolian Residence Permit Card + local address registration + employer/GASI letter",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "2-5 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -6841,7 +6841,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + legalized lease + Carte de Sejour (or Recepisse) + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-21 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -6938,7 +6938,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + MHAISS residence/work permit + local address/lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -7033,7 +7033,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Long-term Non-Tourist, Business, Study, or Marriage Visa + local address + PAN (if working)",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "High"
       },
@@ -7319,12 +7319,12 @@
         "visa_private_insurance_mandate": "No"
       },
       "banking_fatca": {
-        "fatca_iga_status": "No IGA",
+        "fatca_iga_status": "Model 2 - Agreement in Substance",
         "fatca_friction_tier": "Moderate",
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + cedula de residencia + utility proof + income verification + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-21 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -7421,7 +7421,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + MVR residence card or DOOEL registration + notarized lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "Low"
       },
@@ -7712,7 +7712,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Royal Oman Police Resident Card + sponsor letter or Mulkiya property deed + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "2-7 days",
         "investment_brokerage_friction": "Low"
       },
@@ -8387,7 +8387,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Qatar ID (QID) + employer salary certificate (or property title deed) + local address",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "2-5 days",
         "investment_brokerage_friction": "Low"
       },
@@ -8581,7 +8581,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + DGIE Foreigner ID/permit + Kigali lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "Easy"
       },
@@ -8678,7 +8678,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + residence permit/CBI + 2 reference letters + source-of-funds + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "10-21 days",
         "investment_brokerage_friction": "Low"
       },
@@ -8775,7 +8775,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Live It / Work Permit / CBI certificate + lease/utility bill + 2 reference letters + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "14-28 days",
         "investment_brokerage_friction": "High"
       },
@@ -8870,7 +8870,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Iqama or Premium Residency ID + SPL National Address + Absher/Nafath + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "1-3 days",
         "investment_brokerage_friction": "Low"
       },
@@ -9256,7 +9256,7 @@
         "non_resident_account_possible": true,
         "local_tax_id_required": "No",
         "local_tax_id_name": "Slovak Temporary Residence Card (or Foreign Police filing receipt) + Rodne cislo",
-        "eu_basic_payment_account_right": false,
+        "eu_basic_payment_account_right": true,
         "typical_days_to_open": "3-10 days",
         "investment_brokerage_friction": "High"
       },
@@ -9448,7 +9448,7 @@
         "non_resident_account_possible": true,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Passport + valid SA visa/permit + FICA proof of address + SARS tax number (if resident) + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -9739,7 +9739,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Sri Lankan Residence Visa + local address proof + SWIFT inward remittance source",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "High"
       },
@@ -10127,7 +10127,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + Class A/B/C Residence Permit + TRA TIN + lease + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "5-14 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -10229,7 +10229,7 @@
         "investment_brokerage_friction": "High"
       },
       "paperwork": {
-        "hague_apostille_member": "Yes",
+        "hague_apostille_member": "No",
         "fbi_background_check_required": "Conditional",
         "sworn_translation_required": "Certified",
         "consular_filing_required": "Consular Required",
@@ -10319,7 +10319,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "Work Permit / PR + BIR tax number + utility bill + employer letter + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "21-42 days",
         "investment_brokerage_friction": "Moderate"
       },
@@ -10513,7 +10513,7 @@
         "non_resident_account_possible": false,
         "local_tax_id_required": "Yes",
         "local_tax_id_name": "US passport + PRC or Annual Residence Permit + Land Register deed/lease + bank references + Form W-9",
-        "eu_basic_payment_account_right": true,
+        "eu_basic_payment_account_right": false,
         "typical_days_to_open": "7-21 days",
         "investment_brokerage_friction": "Low"
       },
